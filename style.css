@@ -1,0 +1,111 @@
+/* =====================================================
+   Premiere Physical Therapy - shared styles
+   Colors are taken from the original site:
+     #006699  brand blue
+     #99ccff  light blue
+     #ffffff  white
+   ===================================================== */
+
+
+/* ---------- Navigation bar ---------- */
+
+.site-nav {
+  background-color: #006699;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* The list of links sits in one row */
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0 8px;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 16px 7px 12px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  /* Keep two-word labels like "ABOUT US" on one line */
+  white-space: nowrap;
+  /* A see-through bottom border that turns light blue on hover */
+  border-bottom: 4px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.nav-links a:hover {
+  border-bottom-color: #99ccff;
+}
+
+/* The page you are on (set with aria-current="page" in the HTML) */
+.nav-links a[aria-current="page"] {
+  background-color: #005580;
+  border-bottom-color: #99ccff;
+}
+
+/* Clear outline for people who move through the links with the Tab key */
+.nav-links a:focus-visible,
+.nav-toggle:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: -5px;
+}
+
+/* The "Menu" button is only needed on small screens */
+.nav-toggle {
+  display: none;
+}
+
+
+/* ---------- Small screens (phones) ---------- */
+
+@media (max-width: 700px) {
+  .nav-toggle {
+    display: block;
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    background-color: #006699;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  /* Stack the links on top of each other */
+  .nav-links {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .nav-links a {
+    padding: 14px 20px;
+    border-bottom: 1px solid #005580;
+    border-left: 4px solid transparent;
+  }
+
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] {
+    border-bottom-color: #005580;
+    border-left-color: #99ccff;
+  }
+
+  /* script.js adds this class to hide the links until "Menu" is clicked */
+  .site-nav.is-closed .nav-links {
+    display: none;
+  }
+}
+
+
+/* ---------- Turn off motion for people who ask for less of it ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-links a {
+    transition: none;
+  }
+}
