@@ -11,6 +11,7 @@
 		A:hover {color:"#006699"; text-decoration:underline}
 -->
 		</style>
+		<link rel="stylesheet" href="style.css">
 	</head>
 
 	<body bgcolor="#ffffff" LEFTMARGIN=0 TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0>  <center>
@@ -29,14 +30,10 @@
 								<td></td>
 								<td colspan="2" align="right">
 									<table border="0" cellpadding="0" cellspacing="0">
-										<tr height="20">
-											<td height="20"></td>
-											<td width="20" height="20"></td>
-										</tr>
 										<tr>
 											<td>
-												<div align="right">
-													<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#006699"><b>Phone: 949-900-1300<br>
+												<div class="contact-info" align="right">
+													<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#006699"><b>Phone: <a class="contact-phone-link" href="tel:9499001300">949-900-1300</a><br>
 															</b>
 																
 															23141 Moulton Pkwy Suite 201<br>
@@ -49,7 +46,7 @@
 															
 															
 											
-										E-mail: <a href="mailto: info@premierept.net" title="Contact - Premiere Physical Therapy">info@premierept.net</a> </font></p>
+										E-mail: <a href="mailto:info@premierept.net" title="Contact - Premiere Physical Therapy">info@premierept.net</a> </font></p>
 												</div>
 											</td>
 											<td width="20"></td>
@@ -58,32 +55,26 @@
 								</td>
 							</tr>
 							<tr>
-								<td valign="top">
-									<table border="0" cellpadding="20" cellspacing="0">
-										<tr>
-											<td><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="index.html">HOME</a></font>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="about_us.html">ABOUT US</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="services.html"><b>SERVICES</b></a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="staff.html">STAFF</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="insurance.html">INSURANCE</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="testimonials.html">TESTIMONIALS</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="patient_forms.html">PATIENT FORMS</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="FAQs.html">FAQs</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="location.html">LOCATION</a><br>
-													</font></p>
-												<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="2" color="#006699"><a href="contact_us.html">CONTACT US</a></font></p>
-											</td>
-										</tr>
-									</table>
+								<td colspan="4">
+									<!-- Navigation bar (styles in style.css, Menu button in script.js) -->
+									<nav class="site-nav" aria-label="Main">
+										<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+										<ul class="nav-links" id="nav-links">
+											<li><a href="index.html">HOME</a></li>
+											<li><a href="about_us.html">ABOUT US</a></li>
+											<li><a href="services.html" aria-current="page">SERVICES</a></li>
+											<li><a href="staff.html">STAFF</a></li>
+											<li><a href="insurance.html">INSURANCE</a></li>
+											<li><a href="patient_forms.html">PATIENT FORMS</a></li>
+											<li><a href="FAQs.html">FAQs</a></li>
+											<li><a href="location.html">LOCATION</a></li>
+											<li><a href="contact_us.html">CONTACT US</a></li>
+										</ul>
+									</nav>
 								</td>
-								<td colspan="3" valign="top">
+							</tr>
+							<tr>
+								<td colspan="4" valign="top">
 									<table border="0" cellpadding="20" cellspacing="0">
 										<tr>
 											<td colspan="2"><font face="Times New Roman,Georgia,Times" color="#666666" size="5"><b>Services</b></font><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666"><br>
@@ -93,13 +84,13 @@
 												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#006699"><b>We treat:</b><br>
 													</font></p>
 												<ul>
-													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Craniomandibular Conditions</b> 栔MJ Disorders<br>
+													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Craniomandibular Conditions</b> - MJ Disorders<br>
 														</font>
-													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Medical Conditions </b><b> </b>栁rthritis,  Tension Headaches, Chronic Fatigue, Fibromyalgia, Lymphedema, Migraines, Osteoporosis, Scoliosis, Myofascial Pain <br>
+													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Medical Conditions </b><b> </b>- Arthritis,  Tension Headaches, Chronic Fatigue, Fibromyalgia, Lymphedema, Migraines, Osteoporosis, Scoliosis, Myofascial Pain <br>
 														</font>
-													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Orthopaedic &amp; Sports Medicine Conditions </b>栁nkle Injuries, Back Pain (Lumbago, Sciatica, DDD/DJD, Herniated Discs, Post-Surgical), Hand/Wrist Pain (Carpal Tunnel Syndrome &amp; Repetitive Strain Injuries), Knee Pain (DJD, Osteoarthritis, Patellofemoral, Meniscus, Ligament injuries), Neck Pain (Whiplash, DJD/DDD), Shoulder Injuries (Rotator Cuff, AC Joint), General Sprains/Strains, Tendonitis, Work-related injuries, and Post Surgical Rehabilitation<br>
+													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Orthopaedic &amp; Sports Medicine Conditions </b>- Ankle Injuries, Back Pain (Lumbago, Sciatica, DDD/DJD, Herniated Discs, Post-Surgical), Hand/Wrist Pain (Carpal Tunnel Syndrome &amp; Repetitive Strain Injuries), Knee Pain (DJD, Osteoarthritis, Patellofemoral, Meniscus, Ligament injuries), Neck Pain (Whiplash, DJD/DDD), Shoulder Injuries (Rotator Cuff, AC Joint), General Sprains/Strains, Tendonitis, Work-related injuries, and Post Surgical Rehabilitation<br>
 														</font>
-													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Podiatric Conditions </b><b> </b>栈eel Spurs, Plantar Fasciitis, Metatarsalgia, MortonⳠNeuroma<br>
+													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b>Podiatric Conditions </b><b> </b>- Heel Spurs, Plantar Fasciitis, Metatarsalgia, Morton's Neuroma<br>
 														</font>
 												</ul>
 												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#006699"><b>The physical or mechanical means employed may include:</b></font><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b><br>
@@ -114,7 +105,7 @@
 														</font>
 													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular">Mechanical Lumbar &amp; Cervical Traction/Decompression<br>
 														</font>
-													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular">Specialized Taping Techniques 栍cConnell Taping and Kinesiotaping<br>
+													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular">Specialized Taping Techniques &ndash; McConnell Taping and Kinesiotaping<br>
 														</font>
 												</ul>
 												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#006699"><b>Other services &quot;By Appointment&quot; include:</b></font><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b><br>
@@ -127,17 +118,55 @@
 													<li type="disc"><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular">Massage Therapy <br>
 														</font>
 												</ul>
+
+												<div class="testimonials">
+													<h2>What Our Patients Say</h2>
+
+													<div class="testimonial">
+														<p>A Miracle! I had experienced debilitating low back pain for many years until I was treated by the friendly, knowledgeable staff. The exercises and hands on treatment made an immense difference with my chronic pain.</p>
+														<p class="testimonial-name">- Jean H.</p>
+													</div>
+
+													<div class="testimonial">
+														<p>After having knee surgery to repair my ACL, I was uncertain of my future and returning to playing basketball. After hours of countless strengthening exercises, I returned to basketball feeling stronger and quicker than ever before.</p>
+														<p class="testimonial-name">- Steve D.</p>
+													</div>
+
+													<div class="testimonial">
+														<p>I have been to many therapy clinics and none compared to here. The patient care is phenomenal. I enjoyed being a patient here and would highly recommend the clinic.</p>
+														<p class="testimonial-name">- Greg T.</p>
+													</div>
+											
+												</div>
 											</td>
 										</tr>
 									</table>
 								</td>
 							</tr>
-							<tr height="75">
-								<td colspan="4" bgcolor="#99ccff" height="75">
-									<div align="center">
-										<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="1"><a href="index.html">home</a> |</font> <font size="1" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="about_us.html">about us</a> | <a href="services.html">services</a> | <a href="staff.html">staff</a> | <a href="insurance.html">insurance</a> | <a href="testimonials.html">testimonials</a> | <a href="patient_forms.html">patient forms</a> | <a href="FAQs.html">faq's</a> | <a href="location.html">location</a> | <a href="contact_us.html">contact us</a></font></p>
-										<p><font size="1" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">copyrighted 2009 by Premiere Physical Therapy</font></p>
-									</div>
+							<tr>
+								<td colspan="4">
+									<!-- Footer (styles in style.css, same on every page) -->
+									<footer class="site-footer">
+										<div class="footer-top">
+											<div class="footer-contact">
+												<p class="footer-name">Premiere Physical Therapy</p>
+												<p>23141 Moulton Pkwy Suite 201<br>Laguna Hills, CA 92653</p>
+												<p>Phone: <a href="tel:9499001300">949-900-1300</a><br>E-mail: <a href="mailto:info@premierept.net">info@premierept.net</a></p>
+											</div>
+											<ul class="footer-links" aria-label="Footer">
+												<li><a href="index.html">Home</a></li>
+												<li><a href="about_us.html">About Us</a></li>
+												<li><a href="services.html">Services</a></li>
+												<li><a href="staff.html">Staff</a></li>
+												<li><a href="insurance.html">Insurance</a></li>
+												<li><a href="patient_forms.html">Patient Forms</a></li>
+												<li><a href="FAQs.html">FAQs</a></li>
+												<li><a href="location.html">Location</a></li>
+												<li><a href="contact_us.html">Contact Us</a></li>
+											</ul>
+										</div>
+										<p class="footer-copyright">&copy; <span id="current-year">2026</span> Premiere Physical Therapy</p>
+									</footer>
 								</td>
 							</tr>
 						</table>
@@ -145,6 +174,7 @@
 				</tr>
 			</table>
 			<p></p>
+		<script src="script.js"></script>
 		
 	</body>
 
