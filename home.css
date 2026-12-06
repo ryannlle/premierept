@@ -7,6 +7,16 @@
    ===================================================== */
 
 
+/* ---------- Contact info (top right, above the nav bar) ---------- */
+
+/* Space between the e-mail line and the nav bar.
+   On its own, the paragraph's bottom margin wasn't showing up
+   inside this old table, so padding is added to the box around it. */
+.contact-info {
+  padding-bottom: 16px;
+}
+
+
 /* ---------- Intro area ---------- */
 
 .home-intro {
