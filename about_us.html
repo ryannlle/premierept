@@ -1,126 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About &amp; Staff - Premiere Physical Therapy</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-  <header class="site-header">
-    <div class="header-top">
-      <a href="index.html" title="Home - Premiere Physical Therapy">
-        <img src="images/PPT_Banner_01.gif" alt="Premiere Physical Therapy">
-      </a>
-      <div class="header-contact">
-        <p><strong>Phone:</strong> <a href="tel:9499001300">949-900-1300</a></p>
-        <p>23141 Moulton Pkwy Suite 201, Laguna Hills, CA 92653</p>
-        <p><strong>Email:</strong> <a href="mailto:info@premierept.net">info@premierept.net</a></p>
-      </div>
-    </div>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>About &amp; Staff - Premiere Physical Therapy</title>
+		<link rel="stylesheet" href="style.css">
+	</head>
 
-    <nav class="site-nav" aria-label="Main">
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">HOME</a></li>
-        <li><a href="about_us.html" aria-current="page">ABOUT &amp; STAFF</a></li>
-        <li><a href="services.html">SERVICES</a></li>
-        <li><a href="patient_forms.html">PATIENT RESOURCES</a></li>
-        <li><a href="contact_us.html">CONTACT US</a></li>
-      </ul>
-    </nav>
-  </header>
+	<body>
+		<div class="page">
 
-  <section class="page-header">
-    <h1>About Premiere Physical Therapy</h1>
-    <p>Dedicated to helping our community move better, recover faster, and live pain-free.</p>
-  </section>
+			<!-- Banner: same images as the original site, laid out with flexbox instead of a table -->
+			<header class="site-header">
+				<div class="banner">
+					<a class="banner-logo" href="index.html" title="Home - Premiere Physical Therapy"><img src="images/PPT_Banner_01.gif" width="279" height="150" alt="Premiere Physical Therapy - Spine &amp; Sports Medicine"></a>
+					<img class="banner-photo-1" src="images/PPT_Banner_02.gif" width="250" height="150" alt="">
+					<img class="banner-photo-2" src="images/PPT_Banner_03.gif" width="248" height="150" alt="">
+					<img class="banner-photo-3" src="images/PPT_Banner_04.gif" width="247" height="150" alt="">
+				</div>
+				<div class="banner-bottom">
+					<img class="banner-swoosh" src="images/PPT_Banner_05.gif" width="279" height="83" alt="">
+					<div class="contact-info">
+						<p><b>Phone: <a class="contact-phone-link" href="tel:9499001300">949-900-1300</a></b><br>
+							23141 Moulton Pkwy Suite 201<br>
+							Laguna Hills, CA 92653</p>
+						<p>E-mail: <a href="mailto:info@premierept.net" title="Contact - Premiere Physical Therapy">info@premierept.net</a></p>
+					</div>
+				</div>
+			</header>
 
-  <main>
-    <section class="container about-row">
-  <div class="about-content">
-    <h2>Our Approach to Care</h2>
-    <p>Premiere Physical Therapy is a physical therapist owned and operated outpatient orthopaedic clinic. We complete a comprehensive evaluation of each patient's physical status and develop personalized, one-on-one treatments focused on:</p>
-    <ul>
-      <li>Relieving pain and discomfort while regaining movement</li>
-      <li>Restoring pain-free function</li>
-      <li>Rebuilding strength and stability</li>
-      <li>Training patients to adapt to permanent physical changes</li>
-    </ul>
-    <p>Treatments are individually customized for a broad range of fitness and ability levels, from post-op rehab patients to elite athletes.</p>
+			<!-- Navigation bar (styles in style.css, Menu button in script.js) -->
+			<nav class="site-nav" aria-label="Main">
+				<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+				<ul class="nav-links" id="nav-links">
+					<li><a href="index.html">HOME</a></li>
+					<li><a href="about_us.html" aria-current="page">ABOUT US</a></li>
+					<li><a href="services.html">SERVICES</a></li>
+					<li><a href="staff.html">STAFF</a></li>
+					<li><a href="insurance.html">INSURANCE</a></li>
+					<li><a href="patient_forms.html">PATIENT FORMS</a></li>
+					<li><a href="FAQs.html">FAQs</a></li>
+					<li><a href="location.html">LOCATION</a></li>
+					<li><a href="contact_us.html">CONTACT US</a></li>
+				</ul>
+			</nav>
 
-    <h3>Interdisciplinary Team Approach</h3>
-    <p>We actively communicate with your referring physician so our patients achieve the highest functional level possible. Premiere PT shares an adjoining suite with <a href="http://www.amerrittmd.com" target="_blank">Andrew Merritt, MD, DABPMR</a>, a Physical Medicine &amp; Rehabilitation physician who has practiced in Southern Orange County for over 16 years.</p>
-    <p>Dr. Merritt performs a comprehensive medical examination prior to physical therapy, coordinates treatment protocols with our staff, and conducts regular follow-ups to ensure a safe, self-sufficient recovery.</p>
-  </div>
+			<!-- Page content (styles in style.css) -->
+			<main class="page-content">
+				<h1>About Premiere Physical Therapy</h1>
+				<p>Dedicated to helping our community move better, recover faster, and live pain-free.</p>
 
-  <aside class="about-sidebar">
-    <img src="images/gym6a.jpg" alt="Physical therapist working with a patient at Premiere PT" class="clinic-photo">
-    <h3>Members Of</h3>
-    <ul>
-      <li><a href="http://www.apta.org" target="_blank">American Physical Therapy Association (APTA)</a></li>
-      <li><a href="http://www.orthopt.org/" target="_blank">Orthopaedic Section – APTA</a></li>
-      <li><a href="http://www.nsca-lift.org/" target="_blank">National Strength and Conditioning Association (NSCA)</a></li>
-    </ul>
-  </aside>
-</section>
-<section class="staff-section" id="staff">
-  <div class="container">
-    <h2 class="section-title">Meet Our Staff</h2>
-    <p class="section-subtitle">Experienced clinicians dedicated to helping you recover safely.</p>
+				<section class="about-row">
+					<div class="about-content">
+						<h2>Our Approach to Care</h2>
+						<p>Premiere Physical Therapy is a physical therapist owned and operated outpatient orthopaedic clinic. We complete a comprehensive evaluation of each patient's physical status and develop personalized, one-on-one treatments focused on:</p>
+						<ul>
+							<li>Relieving pain and discomfort while regaining movement</li>
+							<li>Restoring pain-free function</li>
+							<li>Rebuilding strength and stability</li>
+							<li>Training patients to adapt to permanent physical changes</li>
+						</ul>
+						<p>Treatments are individually customized for a broad range of fitness and ability levels, from post-op rehab patients to elite athletes.</p>
 
-    <div class="staff-grid">
-      <div class="staff-card">
-        <img src="images/Patrick.jpg" alt="Patrick Le, PT, MPT, OCS, CSCS, ATRIC">
-        <div class="staff-info">
-          <h3>Patrick Le, PT, MPT, OCS, CSCS, ATRIC</h3>
-          <p class="staff-role">Owner &amp; Director</p>
-          <p>Patrick earned his BS in Physical Anthropology from UC Santa Barbara (1996) and his Master's in Physical Therapy from Western University of Health Sciences (2000). Board-certified in Orthopaedics (OCS), Strength &amp; Conditioning (CSCS), and Aquatic Therapy (ATRIC), he specializes in orthopaedic rehab, sports medicine, and manual therapy.</p>
-        </div>
-      </div>
+						<h3>Interdisciplinary Team Approach</h3>
+						<p>We actively communicate with your referring physician so our patients achieve the highest functional level possible. Premiere PT shares an adjoining suite with <a href="http://www.amerrittmd.com" target="_blank">Andrew Merritt, MD, DABPMR</a>, a Physical Medicine &amp; Rehabilitation physician who has practiced in Southern Orange County for over 16 years.</p>
+						<p>Dr. Merritt performs a comprehensive medical examination prior to physical therapy, coordinates treatment protocols with our staff, and conducts regular follow-ups to ensure a safe, self-sufficient recovery.</p>
+					</div>
 
-      <div class="staff-card">
-        <img src="images/Julie.jpg" alt="Julie Thomas, PT, DPT, CSCS">
-        <div class="staff-info">
-          <h3>Julie Thomas, PT, DPT, CSCS</h3>
-          <p class="staff-role">Physical Therapist</p>
-          <p>Julie earned her BS in Kinesiology from California Baptist University (2002) and her Doctorate in Physical Therapy from Loma Linda University (2005). A Certified Strength and Conditioning Specialist (CSCS), she focuses on sports medicine, lower-extremity biomechanics, and musculoskeletal pain.</p>
-        </div>
-      </div>
+					<aside class="about-sidebar">
+						<img class="clinic-photo" src="images/gym6a.jpg" width="200" height="200" alt="Physical therapist working with a patient at Premiere PT">
+						<h3>Members Of</h3>
+						<ul>
+							<li><a href="http://www.apta.org" target="_blank">American Physical Therapy Association (APTA)</a></li>
+							<li><a href="http://www.orthopt.org/" target="_blank">Orthopaedic Section &ndash; APTA</a></li>
+							<li><a href="http://www.nsca-lift.org/" target="_blank">National Strength and Conditioning Association (NSCA)</a></li>
+						</ul>
+					</aside>
+				</section>
 
-      <div class="staff-card">
-        <img src="images/Todd.jpg" alt="Todd Richardson, PT Aide">
-        <div class="staff-info">
-          <h3>Todd Richardson</h3>
-          <p class="staff-role">PT Aide</p>
-          <p>With over 14 years of experience in physical therapy, Todd focuses on therapeutic exercise, massage therapy, and general strength conditioning, applying his background in mixed martial arts to patient rehabilitation.</p>
-        </div>
-      </div>
+				<section class="staff-section" id="staff">
+					<h2>Meet Our Staff</h2>
+					<p>Experienced clinicians dedicated to helping you recover safely.</p>
 
-      <div class="staff-card">
-        <img src="images/Cary.jpg" alt="Cary Suficool, Massage Therapist">
-        <div class="staff-info">
-          <h3>Cary Suficool</h3>
-          <p class="staff-role">Massage Therapist</p>
-          <p>Certified at CalCopa Massage School in Huntington Beach (2002), Cary brings extensive training in Swedish, deep tissue, effleurage, and petrissage massage techniques to support muscle recovery.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="site-footer">
-  <p>
-    <a href="index.html">Home</a> |
-    <a href="about_us.html">About &amp; Staff</a> |
-    <a href="services.html">Services</a> |
-    <a href="patient_forms.html">Patient Resources</a> |
-    <a href="contact_us.html">Contact Us</a>
-  </p>
-  <p>23141 Moulton Pkwy Suite 201, Laguna Hills, CA 92653 &bull; <a href="tel:9499001300">949-900-1300</a></p>
-  <p>&copy; 2026 Premiere Physical Therapy</p>
-</footer>
-  <script src="script.js"></script>
-</body>
+					<div class="staff-grid">
+						<div class="staff-card">
+							<img src="images/Patrick.jpg" width="150" height="200" alt="Patrick Le, PT, MPT, OCS, CSCS, ATRIC">
+							<div class="staff-info">
+								<h3>Patrick Le, PT, MPT, OCS, CSCS, ATRIC</h3>
+								<p class="staff-role">Owner &amp; Director</p>
+								<p>Patrick earned his BS in Physical Anthropology from UC Santa Barbara (1996) and his Master's in Physical Therapy from Western University of Health Sciences (2000). Board-certified in Orthopaedics (OCS), Strength &amp; Conditioning (CSCS), and Aquatic Therapy (ATRIC), he specializes in orthopaedic rehab, sports medicine, and manual therapy.</p>
+							</div>
+						</div>
+
+						<div class="staff-card">
+							<img src="images/Julie.jpg" width="150" height="200" alt="Julie Thomas, PT, DPT, CSCS">
+							<div class="staff-info">
+								<h3>Julie Thomas, PT, DPT, CSCS</h3>
+								<p class="staff-role">Physical Therapist</p>
+								<p>Julie earned her BS in Kinesiology from California Baptist University (2002) and her Doctorate in Physical Therapy from Loma Linda University (2005). A Certified Strength and Conditioning Specialist (CSCS), she focuses on sports medicine, lower-extremity biomechanics, and musculoskeletal pain.</p>
+							</div>
+						</div>
+
+						<div class="staff-card">
+							<img src="images/Todd.jpg" width="150" height="200" alt="Todd Richardson, PT Aide">
+							<div class="staff-info">
+								<h3>Todd Richardson</h3>
+								<p class="staff-role">PT Aide</p>
+								<p>With over 14 years of experience in physical therapy, Todd focuses on therapeutic exercise, massage therapy, and general strength conditioning, applying his background in mixed martial arts to patient rehabilitation.</p>
+							</div>
+						</div>
+
+						<div class="staff-card">
+							<img src="images/Cary.jpg" width="150" height="200" alt="Cary Suficool, Massage Therapist">
+							<div class="staff-info">
+								<h3>Cary Suficool</h3>
+								<p class="staff-role">Massage Therapist</p>
+								<p>Certified at CalCopa Massage School in Huntington Beach (2002), Cary brings extensive training in Swedish, deep tissue, effleurage, and petrissage massage techniques to support muscle recovery.</p>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+
+			<!-- Footer (styles in style.css, same on every page) -->
+			<footer class="site-footer">
+				<div class="footer-top">
+					<div class="footer-contact">
+						<p class="footer-name">Premiere Physical Therapy</p>
+						<p>23141 Moulton Pkwy Suite 201<br>Laguna Hills, CA 92653</p>
+						<p>Phone: <a href="tel:9499001300">949-900-1300</a><br>E-mail: <a href="mailto:info@premierept.net">info@premierept.net</a></p>
+					</div>
+					<ul class="footer-links" aria-label="Footer">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="about_us.html">About Us</a></li>
+						<li><a href="services.html">Services</a></li>
+						<li><a href="staff.html">Staff</a></li>
+						<li><a href="insurance.html">Insurance</a></li>
+						<li><a href="patient_forms.html">Patient Forms</a></li>
+						<li><a href="FAQs.html">FAQs</a></li>
+						<li><a href="location.html">Location</a></li>
+						<li><a href="contact_us.html">Contact Us</a></li>
+					</ul>
+				</div>
+				<p class="footer-copyright">&copy; <span id="current-year">2026</span> Premiere Physical Therapy</p>
+			</footer>
+
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+
 </html>
