@@ -6,7 +6,72 @@
      #ffffff  white
    ===================================================== */
 
+/* ---------- Base Typography ---------- */
 
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #666666;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666666;
+  line-height: 1.6;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #006699;
+}
+
+/* ---------- Header & Page Banner ---------- */
+
+.header-top {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-contact {
+  text-align: right;
+  font-size: 14px;
+  color: #006699;
+}
+
+.header-contact p {
+  margin: 3px 0;
+}
+
+.header-contact a {
+  color: #006699;
+  text-decoration: none;
+}
+
+.header-contact a:hover {
+  text-decoration: underline;
+}
+
+.page-header {
+  background-color: #f0f6fa;
+  border-bottom: 2px solid #99ccff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.page-header h1 {
+  margin: 0 0 8px 0;
+}
+
+.page-header p {
+  margin: 0 auto;
+  max-width: 600px;
+}
 /* ---------- Navigation bar ---------- */
 
 .site-nav {
