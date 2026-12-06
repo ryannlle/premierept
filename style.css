@@ -15,10 +15,13 @@
   margin: 0;
 }
 
+/* A small gap between the address and the e-mail line */
 .contact-info p + p {
   margin-top: 8px;
 }
 
+/* Contact links: no underline until you hover.
+   The phone number matches the text around it but can be tapped to call. */
 .contact-info a {
   text-decoration: none;
 }
@@ -86,7 +89,7 @@
 
 
 /* ---------- Smaller screens (tablets and phones) ---------- */
-/* The 10 links need the full 1024px, so below that we switch to a Menu button */
+/* The links need the full 1024px, so below that we switch to a Menu button */
 
 @media (max-width: 1023px) {
   .nav-toggle {
@@ -225,210 +228,288 @@ h2 {
     transition: none;
   }
 }
-/* ---------- Base Typography ---------- */
 
-h1 {
-  font-family: Georgia, "Times New Roman", serif;
-  color: #666666;
-}
+
+/* =====================================================
+   Pages rebuilt without tables (Home, About Us)
+   Old table pages don't use these classes, so they are not affected.
+   ===================================================== */
+
+
+/* ---------- Page box ---------- */
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #666666;
-  line-height: 1.6;
+  background-color: #ffffff;
 }
 
-h2 {
-  font-family: Arial, Helvetica, sans-serif;
-  color: #006699;
-}
-
-/* ---------- Header & Page Banner ---------- */
-
-.header-top {
-  max-width: 1000px;
+/* Same 1024px width as the banner, centered on the screen.
+   On smaller screens it shrinks to fit. */
+.page {
+  max-width: 1024px;
   margin: 0 auto;
-  padding: 15px 20px;
+}
+
+/* Images never get wider than the space they are in */
+.page img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ---------- Banner ---------- */
+
+/* The banner images sit side by side in a row */
+.banner,
+.banner-bottom {
   display: flex;
-  flex-wrap: wrap;
+}
+
+/* display: block removes the small gap browsers leave under images */
+.banner img,
+.banner-bottom img {
+  display: block;
+}
+
+/* Each banner piece keeps its share of the 1024px banner,
+   so the whole banner shrinks evenly on smaller screens.
+   Example: the logo is 279px wide, and 279 / 1024 = 27.25% */
+.banner-logo,
+.banner-swoosh {
+  width: 27.25%;
+}
+
+.banner-logo img {
+  width: 100%;
+}
+
+.banner-photo-1 {
+  width: 24.41%;   /* 250px */
+}
+
+.banner-photo-2 {
+  width: 24.22%;   /* 248px */
+}
+
+.banner-photo-3 {
+  width: 24.12%;   /* 247px */
+}
+
+/* Logo swoosh on the left, contact info on the right */
+.banner-bottom {
   justify-content: space-between;
   align-items: center;
-  gap: 15px;
 }
 
-.header-contact {
+/* Contact info beside the swoosh, same look as on the table pages */
+.site-header .contact-info {
+  padding: 0 20px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #006699;
   text-align: right;
-  font-size: 14px;
+}
+
+.contact-info a:focus-visible {
+  outline: 2px solid #006699;
+  outline-offset: 2px;
+}
+
+
+/* ---------- Page content ---------- */
+/* Same spacing and text size as the table pages, so the page title
+   sits in the same spot when you switch pages (20px in from the edges,
+   13px Arial text in grey). */
+
+.page-content {
+  padding: 20px 20px 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #666666;
+  text-align: left;
+}
+
+.page-content p {
+  margin: 0 0 13px;
+}
+
+/* Page title, same as "Services", "Insurance", etc. */
+.page-content h1 {
+  margin: 0 0 16px;
+  font-family: "Times New Roman", Georgia, Times, serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #666666;
+}
+
+.page-content h2 {
+  margin: 0 0 13px;
+}
+
+/* Small blue headings, like "We treat:" on the Services page */
+.page-content h3 {
+  margin: 20px 0 8px;
+  font-size: 13px;
+  font-weight: bold;
   color: #006699;
 }
 
-.header-contact p {
-  margin: 3px 0;
+.page-content ul {
+  margin: 0 0 13px;
+  padding-left: 20px;
 }
 
-.header-contact a {
+.page-content li {
+  margin-bottom: 4px;
+}
+
+.page-content a {
   color: #006699;
   text-decoration: none;
 }
 
-.header-contact a:hover {
+.page-content a:hover {
   text-decoration: underline;
 }
 
-.page-header {
-  background-color: #f0f6fa;
-  border-bottom: 2px solid #99ccff;
-  text-align: center;
-  padding: 40px 20px;
-}
 
-.page-header h1 {
-  margin: 0 0 8px 0;
-}
+/* ---------- About Us page ---------- */
 
-.page-header p {
-  margin: 0 auto;
-  max-width: 600px;
-}
-/* ---------- About Section (about_us.html) ---------- */
-
-.container {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
+/* Text on the left, photo and memberships on the right */
 .about-row {
   display: flex;
-  flex-wrap: wrap;
-  gap: 30px;
+  gap: 20px;
   align-items: flex-start;
 }
 
 .about-content {
-  flex: 2;
-  min-width: 280px;
-}
-
-.about-content h3 {
-  color: #006699;
+  flex: 1;
 }
 
 .about-sidebar {
-  flex: 1;
-  min-width: 240px;
-  background-color: #f8fafc;
-  border: 1px solid #d9e6f2;
-  border-radius: 8px;
-  padding: 20px;
+  flex-shrink: 0;
+  width: 220px;
 }
 
 .about-sidebar h3 {
-  color: #006699;
-  margin: 15px 0 8px 0;
+  margin-top: 16px;
 }
 
 .clinic-photo {
-  width: 100%;
-  max-width: 260px;
-  height: auto;
-  border-radius: 6px;
   display: block;
-  margin: 0 auto;
+  border-radius: 4px;
 }
-/* ---------- Staff Cards (about_us.html) ---------- */
 
+/* Meet Our Staff */
 .staff-section {
-  background-color: #f8fafc;
-  border-top: 1px solid #d9e6f2;
+  margin-top: 26px;
 }
 
-.section-title {
-  text-align: center;
-  margin: 0 0 6px 0;
-}
-
-.section-subtitle {
-  text-align: center;
-  margin: 0 0 30px 0;
-}
-
+/* Two staff cards per row */
 .staff-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
 }
 
 .staff-card {
-  background-color: #ffffff;
-  border: 1px solid #d9e6f2;
-  border-radius: 8px;
-  padding: 20px;
-  width: 440px;
-  max-width: 100%;
   display: flex;
-  gap: 18px;
-  align-items: flex-start;
+  gap: 16px;
+  padding: 16px;
+  border: 1px solid #d9e6f2;
+  border-radius: 4px;
 }
 
+/* All staff photos the same size, cropped from the top so faces show */
 .staff-card img {
-  width: 135px;
-  height: 180px;
+  flex-shrink: 0;
+  width: 120px;
+  height: 160px;
   object-fit: cover;
   object-position: top;
-  border-radius: 6px;
-  flex-shrink: 0;
+  border-radius: 4px;
 }
 
-.staff-info h3 {
-  margin: 0 0 4px 0;
-  color: #006699;
-  font-size: 18px;
+.staff-card h3 {
+  margin: 0 0 4px;
 }
 
 .staff-role {
-  margin: 0 0 10px 0;
   font-weight: bold;
-  font-size: 14px;
 }
 
-.staff-info p:last-child {
-  margin: 0;
-  font-size: 14px;
+.staff-card p:last-child {
+  margin-bottom: 0;
 }
 
+
+/* ---------- Smaller screens (rebuilt pages) ---------- */
+
+/* Tablets: the swoosh gets shorter as the banner shrinks, so give the
+   contact lines a little room so they don't touch the nav bar */
+@media (max-width: 1023px) {
+  .site-header .contact-info {
+    padding: 8px 20px 8px 0;
+  }
+}
+
+/* Phones and small tablets */
+@media (max-width: 700px) {
+  /* Show only the logo and the first photo so the logo stays big enough to read.
+     They now share the space: 279 / 529 = 52.74% and 250 / 529 = 47.26% */
+  /* ".banner" in front so this wins over ".banner img" above */
+  .banner .banner-photo-2,
+  .banner .banner-photo-3 {
+    display: none;
+  }
+
+  .banner-logo,
+  .banner-swoosh {
+    width: 52.74%;
+  }
+
+  .banner-photo-1 {
+    width: 47.26%;
+  }
+
+  /* Contact info moves under the banner and is centered */
+  .banner-bottom {
+    flex-direction: column;
+  }
+
+  .banner-swoosh {
+    align-self: flex-start;
+  }
+
+  .site-header .contact-info {
+    padding: 8px 20px 16px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* About Us: sidebar and staff cards stack in one column */
+  .about-row {
+    flex-direction: column;
+  }
+
+  .staff-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Very small phones: staff photo above the bio */
 @media (max-width: 480px) {
   .staff-card {
     flex-direction: column;
-    align-items: center;
-    text-align: center;
   }
 }
-/* ---------- Footer (about_us.html) ---------- */
 
-.site-footer {
-  background-color: #006699;
-  color: #ffffff;
-  text-align: center;
-  padding: 25px 20px;
-  font-size: 14px;
-}
 
-.site-footer p {
-  margin: 6px 0;
-}
+/* ---------- Footer (same on every page) ---------- */
 
-.site-footer a {
-  color: #99ccff;
-  text-decoration: none;
-}
-
-.site-footer a:hover {
-  text-decoration: underline;
-}
-
+/* Light blue band from the original site.
+   Text uses a darker shade of the brand blue (#004466) because
+   #006699 on light blue is too hard to read (it fails contrast). */
 .site-footer {
   padding: 32px 48px 20px;
   background-color: #99ccff;
@@ -457,6 +538,7 @@ h2 {
   outline-offset: 2px;
 }
 
+/* Contact info on the left, page links on the right */
 .footer-top {
   display: flex;
   justify-content: space-between;
@@ -467,6 +549,7 @@ h2 {
   font-weight: bold;
 }
 
+/* Page links in two neat columns */
 .footer-links {
   display: grid;
   grid-template-columns: auto auto;
@@ -477,6 +560,7 @@ h2 {
   font-size: 16px;
 }
 
+/* In a list the links are clear without underlines, so show them on hover */
 .footer-links a {
   text-decoration: none;
 }
@@ -485,6 +569,8 @@ h2 {
   text-decoration: underline;
 }
 
+/* Thin line above the copyright.
+   ".site-footer" is in front so these win over ".site-footer p" above. */
 .site-footer .footer-copyright {
   margin: 20px 0 0;
   padding-top: 16px;
@@ -498,6 +584,7 @@ h2 {
   }
 }
 
+/* Phones: contact info on top, links underneath */
 @media (max-width: 700px) {
   .site-footer {
     padding: 28px 20px 16px;
