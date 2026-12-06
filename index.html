@@ -12,8 +12,9 @@
 -->
 		</style>
 		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="home.css">
 	</head>
-
+<!-- test -->
 	<body bgcolor="#ffffff" LEFTMARGIN=0 TOPMARGIN=0 MARGINWIDTH=0 MARGINHEIGHT=0>  <center>
 			<table border="0" cellpadding="0" cellspacing="0">
 				<tr>
@@ -37,7 +38,7 @@
 										</tr>
 										<tr>
 											<td>
-												<div align="right">
+												<div class="contact-info" align="right">
 													<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#006699"><b>Phone: 949-900-1300<br>
 															</b>
 																
@@ -80,38 +81,51 @@
 							</tr>
 							<tr>
 								<td colspan="4">
-									<table border="0" cellpadding="20" cellspacing="0">
-										<tr>
-											<td colspan="2"><font face="Times New Roman,Georgia,Times" color="#666666" size="5"><b>Our Mission</b></font><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666"><br>
-												</font>
-												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">To be the <b>PREMIERE</b> provider of outpatient orthopaedic physical therapy services in a supportive, professional, and personable environment.<br>
-													</font></p>
-												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">We are committed to empowering you to excel and succeed in your rehabilitation process.</font><font color="#666666"><br>
-													</font></p>
-											</td>
-										</tr>
-										<tr>
-											<td><font color="#006699" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="3"><b>At Premiere Physical Therapy</b></font><font color="#666666" size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><b><br>
-													</b></font>
-												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">Our commitment to &quot;personalized care&quot; means more than just knowing your name and greeting you with a smile. It means we make it our priority to have knowledge of what makes you unique, such as your occupation and lifestyle. It means we are dedicated to giving you hands-on care and treatment that fit your individual needs and get you back on your feet as quickly as possible.<br>
-													</font></p>
-												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">Our goal at Premiere Physical Therapy is not only to facilitate your rehabilitation, but also to provide you skills you can use to change your routine that will promote long-lasting, permanent relief and prevent recurrence of injury. With confidence and care, we will be a partner in your recovery process.<br>
-													</font></p>
-												<p><font size="2" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">Through the superior clinical care provided by our knowledgeable staff, Premiere Physical Therapy offers our patients access to exceptional therapeutic care and the opportunity to resume the activities you enjoy. <br>
-													</font></p>
-												<p></p>
-											</td>
-											<td valign="middle"><img src="images/PPT_about_us.jpg" width="184" height="275" border="0"></td>
-										</tr>
-									</table>
+									<!-- Homepage intro (styles in home.css) -->
+									<main class="home-intro">
+										<section class="mission">
+											<h1>Our Mission</h1>
+											<p class="mission-lead">To be the <strong>PREMIERE</strong> provider of outpatient orthopaedic physical therapy services in a supportive, professional, and personable environment.</p>
+											<p>We are committed to empowering you to excel and succeed in your rehabilitation process.</p>
+										</section>
+
+										<section class="about-preview">
+											<div class="about-text">
+												<h2>At Premiere Physical Therapy</h2>
+												<p>Our commitment to &quot;personalized care&quot; means more than just knowing your name and greeting you with a smile. It means we make it our priority to have knowledge of what makes you unique, such as your occupation and lifestyle. It means we are dedicated to giving you hands-on care and treatment that fit your individual needs and get you back on your feet as quickly as possible.</p>
+												<p>Our goal at Premiere Physical Therapy is not only to facilitate your rehabilitation, but also to provide you skills you can use to change your routine that will promote long-lasting, permanent relief and prevent recurrence of injury. With confidence and care, we will be a partner in your recovery process.</p>
+												<p>Through the superior clinical care provided by our knowledgeable staff, Premiere Physical Therapy offers our patients access to exceptional therapeutic care and the opportunity to resume the activities you enjoy.</p>
+											</div>
+											<img class="about-photo" src="images/PPT_about_us.jpg" width="184" height="275" alt="A physical therapist helping stretch a patient's leg over a foam roller">
+										</section>
+									</main>
 								</td>
 							</tr>
-							<tr height="75">
-								<td colspan="4" bgcolor="#99ccff" height="75">
-									<div align="center">
-										<p><font face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" size="1"><a href="index.html">home</a> |</font> <font size="1" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular"><a href="about_us.html">about us</a> | <a href="services.html">services</a> | <a href="staff.html">staff</a> | <a href="insurance.html">insurance</a> | <a href="testimonials.html">testimonials</a> | <a href="patient_forms.html">patient forms</a> | <a href="FAQs.html">faq's</a> | <a href="location.html">location</a> | <a href="contact_us.html">contact us</a></font></p>
-										<p><font size="1" face="Arial,Helvetica,Geneva,Swiss,SunSans-Regular" color="#666666">copyrighted 2009 by Premiere Physical Therapy</font></p>
-									</div>
+							<tr>
+								<td colspan="4">
+									<!-- Footer (styles in home.css) -->
+									<footer class="site-footer">
+										<div class="footer-top">
+											<div class="footer-contact">
+												<p class="footer-name">Premiere Physical Therapy</p>
+												<p>23141 Moulton Pkwy Suite 201<br>Laguna Hills, CA 92653</p>
+												<p>Phone: <a href="tel:9499001300">949-900-1300</a><br>E-mail: <a href="mailto:info@premierept.net">info@premierept.net</a></p>
+											</div>
+											<ul class="footer-links" aria-label="Footer">
+												<li><a href="index.html">Home</a></li>
+												<li><a href="about_us.html">About Us</a></li>
+												<li><a href="services.html">Services</a></li>
+												<li><a href="staff.html">Staff</a></li>
+												<li><a href="insurance.html">Insurance</a></li>
+												<li><a href="testimonials.html">Testimonials</a></li>
+												<li><a href="patient_forms.html">Patient Forms</a></li>
+												<li><a href="FAQs.html">FAQs</a></li>
+												<li><a href="location.html">Location</a></li>
+												<li><a href="contact_us.html">Contact Us</a></li>
+											</ul>
+										</div>
+										<p class="footer-copyright">copyrighted 2009 by Premiere Physical Therapy</p>
+									</footer>
 								</td>
 							</tr>
 						</table>
