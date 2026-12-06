@@ -1,0 +1,209 @@
+/* =====================================================
+   Homepage-only styles (linked only from index.html)
+   Shared styles like the nav bar live in style.css.
+   Colors from the original site:
+     #006699  brand blue
+     #666666  grey text
+   ===================================================== */
+
+
+/* ---------- Page box ---------- */
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+}
+
+/* Same 1024px width as the banner, centered on the screen.
+   On smaller screens it shrinks to fit. */
+.page {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+/* Images never get wider than the space they are in */
+.page img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ---------- Banner ---------- */
+
+/* The banner images sit side by side in a row */
+.banner,
+.banner-bottom {
+  display: flex;
+}
+
+/* display: block removes the small gap browsers leave under images */
+.banner img,
+.banner-bottom img {
+  display: block;
+}
+
+/* Each banner piece keeps its share of the 1024px banner,
+   so the whole banner shrinks evenly on smaller screens.
+   Example: the logo is 279px wide, and 279 / 1024 = 27.25% */
+.banner-logo,
+.banner-swoosh {
+  width: 27.25%;
+}
+
+.banner-logo img {
+  width: 100%;
+}
+
+.banner-photo-1 {
+  width: 24.41%;   /* 250px */
+}
+
+.banner-photo-2 {
+  width: 24.22%;   /* 248px */
+}
+
+.banner-photo-3 {
+  width: 24.12%;   /* 247px */
+}
+
+/* Logo swoosh on the left, contact info on the right */
+.banner-bottom {
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* ---------- Contact info (right of the logo swoosh) ---------- */
+/* Same look and spacing as the contact info on the other pages.
+   Link colors are shared and live in style.css. */
+
+.site-header .contact-info {
+  padding: 0 20px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #006699;
+  text-align: right;
+}
+
+.contact-info a:focus-visible {
+  outline: 2px solid #006699;
+  outline-offset: 2px;
+}
+
+
+/* ---------- Intro area ---------- */
+/* Same spacing and text size as the other pages, so the page title
+   sits in the same spot when you switch pages (20px in from the edges,
+   13px Arial text in grey). */
+
+.home-intro {
+  padding: 20px 20px 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666666;
+  text-align: left;
+}
+
+.home-intro p {
+  margin: 0 0 13px;
+  font-size: 13px;
+}
+
+
+/* ---------- Our Mission ---------- */
+
+.mission {
+  margin-bottom: 26px;
+}
+
+/* Same as the page titles on the other pages ("About Us", "Services") */
+.mission h1 {
+  margin: 0 0 16px;
+  font-family: "Times New Roman", Georgia, Times, serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #666666;
+}
+
+.mission strong {
+  color: #006699;
+}
+
+
+/* ---------- At Premiere Physical Therapy ---------- */
+
+/* Text on the left, photo on the right */
+.about-preview {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-text h2 {
+  margin: 0 0 13px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #006699;
+}
+
+.about-photo {
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+
+
+/* =====================================================
+   Smaller screens
+   ===================================================== */
+
+/* ---------- Tablets (narrower than the 1024px banner) ---------- */
+
+/* The swoosh gets shorter as the banner shrinks, so give the
+   contact lines a little room so they don't touch the nav bar */
+@media (max-width: 1023px) {
+  .site-header .contact-info {
+    padding: 8px 20px 8px 0;
+  }
+}
+
+
+/* ---------- Phones and small tablets ---------- */
+
+@media (max-width: 700px) {
+  /* Show only the logo and the first photo so the logo stays big enough to read.
+     They now share the space: 279 / 529 = 52.74% and 250 / 529 = 47.26% */
+  /* ".banner" in front so this wins over ".banner img" above */
+  .banner .banner-photo-2,
+  .banner .banner-photo-3 {
+    display: none;
+  }
+
+  .banner-logo,
+  .banner-swoosh {
+    width: 52.74%;
+  }
+
+  .banner-photo-1 {
+    width: 47.26%;
+  }
+
+  /* Contact info moves under the banner and is centered */
+  .banner-bottom {
+    flex-direction: column;
+  }
+
+  .banner-swoosh {
+    align-self: flex-start;
+  }
+
+  .site-header .contact-info {
+    padding: 8px 20px 16px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* Photo goes under the text instead of beside it */
+  .about-preview {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
