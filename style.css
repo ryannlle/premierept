@@ -70,21 +70,66 @@
 }
 
 
-/* ---------- Small screens (phones) ---------- */
+/* ---------- Smaller screens (tablets and phones) ---------- */
+/* The 10 links need the full 1024px, so below that we switch to a Menu button */
 
-@media (max-width: 700px) {
+@media (max-width: 1023px) {
   .nav-toggle {
     display: block;
+    position: relative;
     width: 100%;
-    padding: 14px 20px;
+    /* extra room on the right for the menu icon */
+    padding: 16px 64px 16px 20px;
     border: none;
     background-color: #006699;
     color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
     text-align: left;
     cursor: pointer;
+  }
+
+  .nav-toggle:hover {
+    background-color: #005580;
+  }
+
+  /* Menu icon drawn with CSS (no image needed).
+     ::after is the middle bar, and its box-shadows draw the top and bottom bars.
+     ::before is hidden until the menu opens. */
+  .nav-toggle::before,
+  .nav-toggle::after {
+    content: "";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    width: 24px;
+    height: 3px;
+    margin-top: -1px;
+    border-radius: 2px;
+    background-color: #ffffff;
+    transition: transform 0.2s;
+  }
+
+  .nav-toggle::after {
+    box-shadow: 0 -8px 0 #ffffff, 0 8px 0 #ffffff;
+  }
+
+  .nav-toggle::before {
+    opacity: 0;
+  }
+
+  /* When the menu is open, the two bars turn into an X */
+  .nav-toggle[aria-expanded="true"]::after {
+    box-shadow: none;
+    transform: rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"]::before {
+    opacity: 1;
+    transform: rotate(-45deg);
   }
 
   /* Stack the links on top of each other */
@@ -158,7 +203,9 @@ h2 {
 /* ---------- Turn off motion for people who ask for less of it ---------- */
 
 @media (prefers-reduced-motion: reduce) {
-  .nav-links a {
+  .nav-links a,
+  .nav-toggle::before,
+  .nav-toggle::after {
     transition: none;
   }
 }
