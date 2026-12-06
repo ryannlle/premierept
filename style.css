@@ -15,13 +15,10 @@
   margin: 0;
 }
 
-/* A small gap between the address and the e-mail line */
 .contact-info p + p {
   margin-top: 8px;
 }
 
-/* Contact links: no underline until you hover.
-   The phone number matches the text around it but can be tapped to call. */
 .contact-info a {
   text-decoration: none;
 }
@@ -197,11 +194,241 @@ h2 {
 }
 
 
-/* ---------- Footer (same on every page) ---------- */
+/* ---------- Testimonials (on the Services page) ---------- */
 
-/* Light blue band from the original site.
-   Text uses a darker shade of the brand blue (#004466) because
-   #006699 on light blue is too hard to read (it fails contrast). */
+.testimonials {
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+/* Each quote gets a light blue box with a line on the left */
+.testimonial {
+  background-color: #eef6ff;
+  border-left: 4px solid #99ccff;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+/* The patient's name sits on the right */
+.testimonial-name {
+  text-align: right;
+  font-style: italic;
+}
+
+
+/* ---------- Turn off motion for people who ask for less of it ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-links a,
+  .nav-toggle::before,
+  .nav-toggle::after {
+    transition: none;
+  }
+}
+/* ---------- Base Typography ---------- */
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #666666;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666666;
+  line-height: 1.6;
+}
+
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #006699;
+}
+
+/* ---------- Header & Page Banner ---------- */
+
+.header-top {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 15px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.header-contact {
+  text-align: right;
+  font-size: 14px;
+  color: #006699;
+}
+
+.header-contact p {
+  margin: 3px 0;
+}
+
+.header-contact a {
+  color: #006699;
+  text-decoration: none;
+}
+
+.header-contact a:hover {
+  text-decoration: underline;
+}
+
+.page-header {
+  background-color: #f0f6fa;
+  border-bottom: 2px solid #99ccff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.page-header h1 {
+  margin: 0 0 8px 0;
+}
+
+.page-header p {
+  margin: 0 auto;
+  max-width: 600px;
+}
+/* ---------- About Section (about_us.html) ---------- */
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.about-content {
+  flex: 2;
+  min-width: 280px;
+}
+
+.about-content h3 {
+  color: #006699;
+}
+
+.about-sidebar {
+  flex: 1;
+  min-width: 240px;
+  background-color: #f8fafc;
+  border: 1px solid #d9e6f2;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.about-sidebar h3 {
+  color: #006699;
+  margin: 15px 0 8px 0;
+}
+
+.clinic-photo {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+}
+/* ---------- Staff Cards (about_us.html) ---------- */
+
+.staff-section {
+  background-color: #f8fafc;
+  border-top: 1px solid #d9e6f2;
+}
+
+.section-title {
+  text-align: center;
+  margin: 0 0 6px 0;
+}
+
+.section-subtitle {
+  text-align: center;
+  margin: 0 0 30px 0;
+}
+
+.staff-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.staff-card {
+  background-color: #ffffff;
+  border: 1px solid #d9e6f2;
+  border-radius: 8px;
+  padding: 20px;
+  width: 440px;
+  max-width: 100%;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.staff-card img {
+  width: 135px;
+  height: 180px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.staff-info h3 {
+  margin: 0 0 4px 0;
+  color: #006699;
+  font-size: 18px;
+}
+
+.staff-role {
+  margin: 0 0 10px 0;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.staff-info p:last-child {
+  margin: 0;
+  font-size: 14px;
+}
+
+@media (max-width: 480px) {
+  .staff-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+/* ---------- Footer (about_us.html) ---------- */
+
+.site-footer {
+  background-color: #006699;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 14px;
+}
+
+.site-footer p {
+  margin: 6px 0;
+}
+
+.site-footer a {
+  color: #99ccff;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
 .site-footer {
   padding: 32px 48px 20px;
   background-color: #99ccff;
@@ -230,7 +457,6 @@ h2 {
   outline-offset: 2px;
 }
 
-/* Contact info on the left, page links on the right */
 .footer-top {
   display: flex;
   justify-content: space-between;
@@ -241,7 +467,6 @@ h2 {
   font-weight: bold;
 }
 
-/* Page links in two neat columns */
 .footer-links {
   display: grid;
   grid-template-columns: auto auto;
@@ -252,7 +477,6 @@ h2 {
   font-size: 16px;
 }
 
-/* In a list the links are clear without underlines, so show them on hover */
 .footer-links a {
   text-decoration: none;
 }
@@ -261,8 +485,6 @@ h2 {
   text-decoration: underline;
 }
 
-/* Thin line above the copyright.
-   ".site-footer" is in front so these win over ".site-footer p" above. */
 .site-footer .footer-copyright {
   margin: 20px 0 0;
   padding-top: 16px;
@@ -276,7 +498,6 @@ h2 {
   }
 }
 
-/* Phones: contact info on top, links underneath */
 @media (max-width: 700px) {
   .site-footer {
     padding: 28px 20px 16px;
@@ -285,39 +506,5 @@ h2 {
   .footer-top {
     flex-direction: column;
     gap: 24px;
-  }
-}
-
-
-/* ---------- Testimonials (on the Services page) ---------- */
-
-.testimonials {
-  margin-top: 30px;
-  /* 13px matches the rest of the text on the Services page */
-  font-size: 13px;
-}
-
-/* Each quote gets a light blue box with a line on the left */
-.testimonial {
-  background-color: #eef6ff;
-  border-left: 4px solid #99ccff;
-  padding: 10px 15px;
-  margin-bottom: 15px;
-}
-
-/* The patient's name sits on the right */
-.testimonial-name {
-  text-align: right;
-  font-style: italic;
-}
-
-
-/* ---------- Turn off motion for people who ask for less of it ---------- */
-
-@media (prefers-reduced-motion: reduce) {
-  .nav-links a,
-  .nav-toggle::before,
-  .nav-toggle::after {
-    transition: none;
   }
 }
