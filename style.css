@@ -275,3 +275,49 @@ h2 {
   margin: 0 auto;
   max-width: 600px;
 }
+/* ---------- About Section (about_us.html) ---------- */
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.about-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.about-content {
+  flex: 2;
+  min-width: 280px;
+}
+
+.about-content h3 {
+  color: #006699;
+}
+
+.about-sidebar {
+  flex: 1;
+  min-width: 240px;
+  background-color: #f8fafc;
+  border: 1px solid #d9e6f2;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.about-sidebar h3 {
+  color: #006699;
+  margin: 15px 0 8px 0;
+}
+
+.clinic-photo {
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+}
