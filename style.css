@@ -6,6 +6,209 @@
      #ffffff  white
    ===================================================== */
 
+
+/* ---------- Contact info (top right, above the nav bar) ---------- */
+
+/* Space between the e-mail line and the nav bar.
+   On its own, the paragraph's bottom margin wasn't showing up
+   inside this old table, so padding is added to the box around it. */
+.contact-info {
+  padding-bottom: 16px;
+}
+
+
+/* ---------- Navigation bar ---------- */
+
+.site-nav {
+  background-color: #006699;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* The list of links sits in one row */
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0 8px;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 16px 7px 12px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  /* Keep two-word labels like "ABOUT US" on one line */
+  white-space: nowrap;
+  /* A see-through bottom border that turns light blue on hover */
+  border-bottom: 4px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.nav-links a:hover {
+  border-bottom-color: #99ccff;
+}
+
+/* The page you are on (set with aria-current="page" in the HTML) */
+.nav-links a[aria-current="page"] {
+  background-color: #005580;
+  border-bottom-color: #99ccff;
+}
+
+/* Clear outline for people who move through the links with the Tab key */
+.nav-links a:focus-visible,
+.nav-toggle:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: -5px;
+}
+
+/* The "Menu" button is only needed on small screens */
+.nav-toggle {
+  display: none;
+}
+
+
+/* ---------- Smaller screens (tablets and phones) ---------- */
+/* The 10 links need the full 1024px, so below that we switch to a Menu button */
+
+@media (max-width: 1023px) {
+  .nav-toggle {
+    display: block;
+    position: relative;
+    width: 100%;
+    /* extra room on the right for the menu icon */
+    padding: 16px 64px 16px 20px;
+    border: none;
+    background-color: #006699;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .nav-toggle:hover {
+    background-color: #005580;
+  }
+
+  /* Menu icon drawn with CSS (no image needed).
+     ::after is the middle bar, and its box-shadows draw the top and bottom bars.
+     ::before is hidden until the menu opens. */
+  .nav-toggle::before,
+  .nav-toggle::after {
+    content: "";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    width: 24px;
+    height: 3px;
+    margin-top: -1px;
+    border-radius: 2px;
+    background-color: #ffffff;
+    transition: transform 0.2s;
+  }
+
+  .nav-toggle::after {
+    box-shadow: 0 -8px 0 #ffffff, 0 8px 0 #ffffff;
+  }
+
+  .nav-toggle::before {
+    opacity: 0;
+  }
+
+  /* When the menu is open, the two bars turn into an X */
+  .nav-toggle[aria-expanded="true"]::after {
+    box-shadow: none;
+    transform: rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"]::before {
+    opacity: 1;
+    transform: rotate(-45deg);
+  }
+
+  /* Stack the links on top of each other */
+  .nav-links {
+    flex-direction: column;
+    padding: 0;
+  }
+
+  .nav-links a {
+    padding: 14px 20px;
+    border-bottom: 1px solid #005580;
+    border-left: 4px solid transparent;
+  }
+
+  .nav-links a:hover,
+  .nav-links a[aria-current="page"] {
+    border-bottom-color: #005580;
+    border-left-color: #99ccff;
+  }
+
+  /* script.js adds this class to hide the links until "Menu" is clicked */
+  .site-nav.is-closed .nav-links {
+    display: none;
+  }
+}
+
+
+/* ---------- Text styles ---------- */
+
+/* Big page headings (like "Our Mission") */
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #666666;
+}
+
+/* Body text, nav, and smaller headings */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #666666;
+}
+
+/* Smaller section headings */
+h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #006699;
+}
+
+
+/* ---------- Testimonials (on the Services page) ---------- */
+
+.testimonials {
+  margin-top: 30px;
+  font-size: 14px;
+}
+
+/* Each quote gets a light blue box with a line on the left */
+.testimonial {
+  background-color: #eef6ff;
+  border-left: 4px solid #99ccff;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+/* The patient's name sits on the right */
+.testimonial-name {
+  text-align: right;
+  font-style: italic;
+}
+
+
+/* ---------- Turn off motion for people who ask for less of it ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-links a,
+  .nav-toggle::before,
+  .nav-toggle::after {
+    transition: none;
+  }
+}
 /* ---------- Base Typography ---------- */
 
 h1 {
@@ -71,106 +274,4 @@ h2 {
 .page-header p {
   margin: 0 auto;
   max-width: 600px;
-}
-/* ---------- Navigation bar ---------- */
-
-.site-nav {
-  background-color: #006699;
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-/* The list of links sits in one row */
-.nav-links {
-  display: flex;
-  justify-content: space-between;
-  margin: 0;
-  padding: 0 8px;
-  list-style: none;
-}
-
-.nav-links a {
-  display: block;
-  padding: 16px 7px 12px;
-  color: #ffffff;
-  font-size: 16px;
-  font-weight: bold;
-  text-decoration: none;
-  /* Keep two-word labels like "ABOUT US" on one line */
-  white-space: nowrap;
-  /* A see-through bottom border that turns light blue on hover */
-  border-bottom: 4px solid transparent;
-  transition: border-color 0.2s;
-}
-
-.nav-links a:hover {
-  border-bottom-color: #99ccff;
-}
-
-/* The page you are on (set with aria-current="page" in the HTML) */
-.nav-links a[aria-current="page"] {
-  background-color: #005580;
-  border-bottom-color: #99ccff;
-}
-
-/* Clear outline for people who move through the links with the Tab key */
-.nav-links a:focus-visible,
-.nav-toggle:focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: -5px;
-}
-
-/* The "Menu" button is only needed on small screens */
-.nav-toggle {
-  display: none;
-}
-
-
-/* ---------- Small screens (phones) ---------- */
-
-@media (max-width: 700px) {
-  .nav-toggle {
-    display: block;
-    width: 100%;
-    padding: 14px 20px;
-    border: none;
-    background-color: #006699;
-    color: #ffffff;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    font-weight: bold;
-    text-align: left;
-    cursor: pointer;
-  }
-
-  /* Stack the links on top of each other */
-  .nav-links {
-    flex-direction: column;
-    padding: 0;
-  }
-
-  .nav-links a {
-    padding: 14px 20px;
-    border-bottom: 1px solid #005580;
-    border-left: 4px solid transparent;
-  }
-
-  .nav-links a:hover,
-  .nav-links a[aria-current="page"] {
-    border-bottom-color: #005580;
-    border-left-color: #99ccff;
-  }
-
-  /* script.js adds this class to hide the links until "Menu" is clicked */
-  .site-nav.is-closed .nav-links {
-    display: none;
-  }
-}
-
-
-/* ---------- Turn off motion for people who ask for less of it ---------- */
-
-@media (prefers-reduced-motion: reduce) {
-  .nav-links a {
-    transition: none;
-  }
 }
