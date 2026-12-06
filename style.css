@@ -390,3 +390,25 @@ h2 {
     text-align: center;
   }
 }
+/* ---------- Footer (about_us.html) ---------- */
+
+.site-footer {
+  background-color: #006699;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 14px;
+}
+
+.site-footer p {
+  margin: 6px 0;
+}
+
+.site-footer a {
+  color: #99ccff;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
