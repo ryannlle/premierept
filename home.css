@@ -196,80 +196,6 @@ body {
 }
 
 
-/* ---------- Footer ---------- */
-
-/* Light blue band from the original site.
-   Text uses a darker shade of the brand blue (#004466) because
-   #006699 on light blue is too hard to read (it fails contrast). */
-.site-footer {
-  padding: 32px 48px 20px;
-  background-color: #99ccff;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #004466;
-  text-align: left;
-}
-
-.site-footer p {
-  margin: 0 0 12px;
-  font-size: 16px;
-  line-height: 1.5;
-}
-
-.site-footer a {
-  color: #004466;
-  text-decoration: underline;
-}
-
-.site-footer a:hover {
-  text-decoration: none;
-}
-
-.site-footer a:focus-visible {
-  outline: 3px solid #004466;
-  outline-offset: 2px;
-}
-
-/* Contact info on the left, page links on the right */
-.footer-top {
-  display: flex;
-  justify-content: space-between;
-  gap: 48px;
-}
-
-.footer-name {
-  font-weight: bold;
-}
-
-/* Page links in two neat columns */
-.footer-links {
-  display: grid;
-  grid-template-columns: auto auto;
-  gap: 8px 40px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: 16px;
-}
-
-/* In a list the links are clear without underlines, so show them on hover */
-.footer-links a {
-  text-decoration: none;
-}
-
-.footer-links a:hover {
-  text-decoration: underline;
-}
-
-/* Thin line above the copyright.
-   ".site-footer" is in front so these win over ".site-footer p" above. */
-.site-footer .footer-copyright {
-  margin: 20px 0 0;
-  padding-top: 16px;
-  border-top: 1px solid #004466;
-  font-size: 14px;
-}
-
-
 /* =====================================================
    Smaller screens
    ===================================================== */
@@ -279,10 +205,6 @@ body {
 @media (max-width: 1023px) {
   .home-intro {
     padding: 32px 32px 40px;
-  }
-
-  .site-footer {
-    padding: 32px 32px 20px;
   }
 }
 
@@ -346,16 +268,6 @@ body {
 
   /* Photo goes under the text instead of beside it */
   .about-preview {
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  /* Footer: contact info on top, links underneath */
-  .site-footer {
-    padding: 28px 20px 16px;
-  }
-
-  .footer-top {
     flex-direction: column;
     gap: 24px;
   }
