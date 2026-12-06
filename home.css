@@ -74,7 +74,8 @@ body {
 
 
 /* ---------- Contact info (right of the logo swoosh) ---------- */
-/* Same look as the contact info on the other pages */
+/* Same look and spacing as the contact info on the other pages.
+   Link colors are shared and live in style.css. */
 
 .site-header .contact-info {
   padding: 0 20px 0 0;
@@ -84,45 +85,6 @@ body {
   text-align: right;
 }
 
-.contact-info p {
-  margin: 0;
-}
-
-.contact-info .contact-phone {
-  font-weight: bold;
-}
-
-/* The light blue line between the phone number and e-mail */
-.contact-divider {
-  margin: 0 8px;
-  color: #99ccff;
-}
-
-/* Small space between the first line and the address */
-.contact-info .contact-address {
-  margin-top: 4px;
-}
-
-/* Keeps "Laguna Hills, CA 92653" together if the address wraps on a small screen */
-.no-wrap {
-  white-space: nowrap;
-}
-
-/* The phone number looks like the text around it but can be tapped to call */
-.contact-phone a {
-  color: #006699;
-  text-decoration: none;
-}
-
-.contact-info .contact-email {
-  color: #0000ee;
-  text-decoration: none;
-}
-
-.contact-info a:hover {
-  text-decoration: underline;
-}
-
 .contact-info a:focus-visible {
   outline: 2px solid #006699;
   outline-offset: 2px;
@@ -130,38 +92,36 @@ body {
 
 
 /* ---------- Intro area ---------- */
+/* Same spacing and text size as the other pages, so the page title
+   sits in the same spot when you switch pages (20px in from the edges,
+   13px Arial text in grey). */
 
 .home-intro {
-  padding: 40px 48px 48px;
+  padding: 20px 20px 40px;
   font-family: Arial, Helvetica, sans-serif;
   color: #666666;
   text-align: left;
 }
 
 .home-intro p {
-  margin: 0 0 16px;
-  font-size: 16px;
-  line-height: 1.6;
+  margin: 0 0 13px;
+  font-size: 13px;
 }
 
 
 /* ---------- Our Mission ---------- */
 
 .mission {
-  margin-bottom: 40px;
+  margin-bottom: 26px;
 }
 
+/* Same as the page titles on the other pages ("About Us", "Services") */
 .mission h1 {
   margin: 0 0 16px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 32px;
+  font-family: "Times New Roman", Georgia, Times, serif;
+  font-size: 24px;
   font-weight: bold;
   color: #666666;
-}
-
-/* The first mission sentence is a little bigger so it stands out */
-.mission .mission-lead {
-  font-size: 18px;
 }
 
 .mission strong {
@@ -175,16 +135,11 @@ body {
 .about-preview {
   display: flex;
   align-items: center;
-  gap: 48px;
-}
-
-.about-text {
-  /* Long lines are hard to read, so stop the text at about 70 characters */
-  max-width: 70ch;
+  gap: 20px;
 }
 
 .about-text h2 {
-  margin: 0 0 16px;
+  margin: 0 0 13px;
   font-size: 20px;
   font-weight: bold;
   color: #006699;
@@ -196,93 +151,17 @@ body {
 }
 
 
-/* ---------- Footer ---------- */
-
-/* Light blue band from the original site.
-   Text uses a darker shade of the brand blue (#004466) because
-   #006699 on light blue is too hard to read (it fails contrast). */
-.site-footer {
-  padding: 32px 48px 20px;
-  background-color: #99ccff;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #004466;
-  text-align: left;
-}
-
-.site-footer p {
-  margin: 0 0 12px;
-  font-size: 16px;
-  line-height: 1.5;
-}
-
-.site-footer a {
-  color: #004466;
-  text-decoration: underline;
-}
-
-.site-footer a:hover {
-  text-decoration: none;
-}
-
-.site-footer a:focus-visible {
-  outline: 3px solid #004466;
-  outline-offset: 2px;
-}
-
-/* Contact info on the left, page links on the right */
-.footer-top {
-  display: flex;
-  justify-content: space-between;
-  gap: 48px;
-}
-
-.footer-name {
-  font-weight: bold;
-}
-
-/* Page links in two neat columns */
-.footer-links {
-  display: grid;
-  grid-template-columns: auto auto;
-  gap: 8px 40px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: 16px;
-}
-
-/* In a list the links are clear without underlines, so show them on hover */
-.footer-links a {
-  text-decoration: none;
-}
-
-.footer-links a:hover {
-  text-decoration: underline;
-}
-
-/* Thin line above the copyright.
-   ".site-footer" is in front so these win over ".site-footer p" above. */
-.site-footer .footer-copyright {
-  margin: 20px 0 0;
-  padding-top: 16px;
-  border-top: 1px solid #004466;
-  font-size: 14px;
-}
-
-
 /* =====================================================
    Smaller screens
    ===================================================== */
 
 /* ---------- Tablets (narrower than the 1024px banner) ---------- */
 
+/* The swoosh gets shorter as the banner shrinks, so give the
+   contact lines a little room so they don't touch the nav bar */
 @media (max-width: 1023px) {
-  .home-intro {
-    padding: 32px 32px 40px;
-  }
-
-  .site-footer {
-    padding: 32px 32px 20px;
+  .site-header .contact-info {
+    padding: 8px 20px 8px 0;
   }
 }
 
@@ -317,45 +196,13 @@ body {
   }
 
   .site-header .contact-info {
-    padding: 4px 20px 16px;
+    padding: 8px 20px 16px;
     font-size: 14px;
     text-align: center;
-    line-height: 1.6;
-  }
-
-  /* Phone and e-mail each get their own line, so the | is not needed */
-  .contact-phone {
-    display: block;
-  }
-
-  .contact-divider {
-    display: none;
-  }
-
-  .contact-info .contact-address {
-    margin-top: 0;
-  }
-
-  .home-intro {
-    padding: 24px 20px 32px;
-  }
-
-  .mission h1 {
-    font-size: 28px;
   }
 
   /* Photo goes under the text instead of beside it */
   .about-preview {
-    flex-direction: column;
-    gap: 24px;
-  }
-
-  /* Footer: contact info on top, links underneath */
-  .site-footer {
-    padding: 28px 20px 16px;
-  }
-
-  .footer-top {
     flex-direction: column;
     gap: 24px;
   }
