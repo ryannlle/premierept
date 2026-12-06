@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Patient Resources - Premiere Physical Therapy</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+	<div class="page">
+		<!-- Banner: same images as the original site, laid out with flexbox instead of a table -->
+		<header class="site-header">
+			<div class="banner">
+				<a class="banner-logo" href="index.html" title="Home - Premiere Physical Therapy"><img
+						src="images/PPT_Banner_01.gif" width="279" height="150"
+						alt="Premiere Physical Therapy - Spine &amp; Sports Medicine"></a>
+				<img class="banner-photo-1" src="images/PPT_Banner_02.gif" width="250" height="150" alt="">
+				<img class="banner-photo-2" src="images/PPT_Banner_03.gif" width="248" height="150" alt="">
+				<img class="banner-photo-3" src="images/PPT_Banner_04.gif" width="247" height="150" alt="">
+			</div>
+			<div class="banner-bottom">
+				<img class="banner-swoosh" src="images/PPT_Banner_05.gif" width="279" height="83" alt="">
+				<div class="contact-info">
+					<p><b>Phone: <a class="contact-phone-link" href="tel:9499001300">949-900-1300</a></b><br>
+						23141 Moulton Pkwy Suite 201<br>
+						Laguna Hills, CA 92653</p>
+					<p>E-mail: <a href="mailto:info@premierept.net"
+							title="Contact - Premiere Physical Therapy">info@premierept.net</a></p>
+				</div>
+			</div>
+		</header>
+
+		<!-- Navigation bar (styles in style.css, Menu button in script.js) -->
+		<nav class="site-nav" aria-label="Main">
+			<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+			<ul class="nav-links" id="nav-links">
+				<li><a href="index.html">HOME</a></li>
+				<li><a href="about_us.html">ABOUT US</a></li>
+				<li><a href="services.html">SERVICES</a></li>
+				<li><a href="staff.html">STAFF</a></li>
+				<li><a href="insurance.html">INSURANCE</a></li>
+				<li><a href="patient_forms.html">PATIENT FORMS</a></li>
+				<li><a href="patient_resources.html" aria-current="page">PATIENT RESOURCES</a></li>
+				<li><a href="location.html">LOCATION</a></li>
+				<li><a href="contact_us.html">CONTACT US</a></li>
+			</ul>
+		</nav>
+
+		<!-- Patient Resources page content -->
+		<main class="page-content">
+
+			<h1>Patient Resources</h1>
+
+			<p>Find helpful information about preparing for your first visit,
+				insurance coverage, patient forms, and frequently asked questions.</p>
+
+			<!-- Quick links to each section -->
+			<div class="resource-links">
+				<a href="#new-patients">New Patients</a>
+				<a href="#insurance">Insurance &amp; Billing</a>
+				<a href="#patient-forms">Patient Forms</a>
+				<a href="#faqs">FAQs</a>
+			</div>
+
+			<!-- New patient information -->
+			<section id="new-patients">
+
+				<h2>Preparing for Your First Visit</h2>
+
+				<p>During your first visit, a licensed physical therapist will
+					evaluate your condition and develop an individualized
+					treatment plan based on your needs.</p>
+
+				<h3>Before Your Appointment</h3>
+
+				<ul>
+					<li>Complete your new patient registration forms.</li>
+					<li>Confirm your insurance coverage and referral requirements.</li>
+					<li>Wear comfortable, loose-fitting clothing.</li>
+					<li>Be prepared to discuss your symptoms and treatment goals.</li>
+				</ul>
+
+				<p>Physical therapy visits typically last approximately
+					45 minutes to one hour.</p>
+
+				<img src="images/gym3a.jpg" width="200" height="300"
+					alt="Patient performing an exercise during physical therapy">
+
+			</section>
+
+			<!-- Insurance information -->
+			<section id="insurance">
+				<h2>Insurance &amp; Billing</h2>
+				<!-- Insurance information will be added here -->
+			</section>
+
+			<!-- Patient paperwork -->
+			<section id="patient-forms">
+
+				<h2>Patient Forms</h2>
+
+				<p>Please review and complete the appropriate patient
+					paperwork before your first visit.</p>
+
+				<ul>
+					<li>
+						<a href="images/PPT_New_Patient_Visit_Form.pdf" download>
+							Download New Patient Visit Form
+						</a>
+						(PDF - 5 pages)
+					</li>
+
+					<li>
+						<a href="images/PPT_Financial_Policy.pdf" download>
+							Download Financial Policy
+						</a>
+						(PDF - 1 page)
+					</li>
+				</ul>
+
+			</section>
+
+			<!-- Frequently asked questions -->
+			<section id="faqs">
+				<h2>Frequently Asked Questions</h2>
+				<!-- FAQ questions and answers will be added here -->
+			</section>
+
+		</main>
+
+		<!-- Footer (styles in style.css, same on every page) -->
+		<footer class="site-footer">
+			<div class="footer-top">
+				<div class="footer-contact">
+					<p class="footer-name">Premiere Physical Therapy</p>
+					<p>23141 Moulton Pkwy Suite 201<br>Laguna Hills, CA 92653</p>
+					<p>Phone: <a href="tel:9499001300">949-900-1300</a><br>E-mail: <a
+							href="mailto:info@premierept.net">info@premierept.net</a></p>
+				</div>
+				<ul class="footer-links" aria-label="Footer">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="about_us.html">About Us</a></li>
+					<li><a href="services.html">Services</a></li>
+					<li><a href="staff.html">Staff</a></li>
+					<li><a href="insurance.html">Insurance</a></li>
+					<li><a href="patient_forms.html">Patient Forms</a></li>
+					<li><a href="FAQs.html">FAQs</a></li>
+					<li><a href="location.html">Location</a></li>
+					<li><a href="contact_us.html">Contact Us</a></li>
+				</ul>
+			</div>
+			<p class="footer-copyright">&copy; <span id="current-year">2026</span> Premiere Physical Therapy</p>
+		</footer>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+
+</html>
