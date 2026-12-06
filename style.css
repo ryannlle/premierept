@@ -9,11 +9,29 @@
 
 /* ---------- Contact info (top right, above the nav bar) ---------- */
 
-/* Space between the e-mail line and the nav bar.
-   On its own, the paragraph's bottom margin wasn't showing up
-   inside this old table, so padding is added to the box around it. */
-.contact-info {
-  padding-bottom: 16px;
+/* The contact lines sit right beside the logo swoosh, so the nav bar
+   can sit directly under the banner with no empty gap above it. */
+.contact-info p {
+  margin: 0;
+}
+
+/* A small gap between the address and the e-mail line */
+.contact-info p + p {
+  margin-top: 8px;
+}
+
+/* Contact links: no underline until you hover.
+   The phone number matches the text around it but can be tapped to call. */
+.contact-info a {
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-info .contact-phone-link {
+  color: #006699;
 }
 
 
@@ -161,7 +179,7 @@
 
 /* Big page headings (like "Our Mission") */
 h1 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Times New Roman", Georgia, Times, serif;
   color: #666666;
 }
 
