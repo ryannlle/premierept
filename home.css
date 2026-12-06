@@ -1,0 +1,45 @@
+/* =====================================================
+   Homepage-only styles (linked only from index.html)
+   The banner, page box, page text and footer are shared
+   and live in style.css.
+   Colors from the original site:
+     #006699  brand blue
+     #666666  grey text
+   ===================================================== */
+
+
+/* ---------- Our Mission ---------- */
+
+.mission {
+  margin-bottom: 26px;
+}
+
+.mission strong {
+  color: #006699;
+}
+
+
+/* ---------- At Premiere Physical Therapy ---------- */
+
+/* Text on the left, photo on the right */
+.about-preview {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-photo {
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+
+
+/* ---------- Phones and small tablets ---------- */
+
+@media (max-width: 700px) {
+  /* Photo goes under the text instead of beside it */
+  .about-preview {
+    flex-direction: column;
+    gap: 24px;
+  }
+}

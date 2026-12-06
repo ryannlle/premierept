@@ -19,3 +19,11 @@ menuButton.addEventListener("click", function () {
   menuButton.setAttribute("aria-expanded", String(!isOpen));
   nav.classList.toggle("is-closed");
 });
+
+
+// ---------- Footer: keep the copyright year up to date ----------
+
+// The HTML already says 2026, so the page still makes sense if
+// JavaScript is off. This swaps in the current year automatically.
+const yearSpan = document.getElementById("current-year");
+yearSpan.textContent = new Date().getFullYear();
