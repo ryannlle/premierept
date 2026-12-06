@@ -7,37 +7,124 @@
    ===================================================== */
 
 
-/* ---------- Contact info (top right, above the nav bar) ---------- */
-/* The space below this block is set in style.css (.contact-info) */
+/* ---------- Page box ---------- */
+
+body {
+  margin: 0;
+  background-color: #ffffff;
+}
+
+/* Same 1024px width as the banner, centered on the screen.
+   On smaller screens it shrinks to fit. */
+.page {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+/* Images never get wider than the space they are in */
+.page img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ---------- Banner ---------- */
+
+/* The banner images sit side by side in a row */
+.banner,
+.banner-bottom {
+  display: flex;
+}
+
+/* display: block removes the small gap browsers leave under images */
+.banner img,
+.banner-bottom img {
+  display: block;
+}
+
+/* Each banner piece keeps its share of the 1024px banner,
+   so the whole banner shrinks evenly on smaller screens.
+   Example: the logo is 279px wide, and 279 / 1024 = 27.25% */
+.banner-logo,
+.banner-swoosh {
+  width: 27.25%;
+}
+
+.banner-logo img {
+  width: 100%;
+}
+
+.banner-photo-1 {
+  width: 24.41%;   /* 250px */
+}
+
+.banner-photo-2 {
+  width: 24.22%;   /* 248px */
+}
+
+.banner-photo-3 {
+  width: 24.12%;   /* 247px */
+}
+
+/* Logo swoosh on the left, contact info on the right */
+.banner-bottom {
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+/* ---------- Contact info (right of the logo swoosh) ---------- */
+/* Same look as the contact info on the other pages */
+
+.site-header .contact-info {
+  padding: 0 20px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #006699;
+  text-align: right;
+}
 
 .contact-info p {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  line-height: 1.5;
-  color: #006699;
 }
 
 .contact-info .contact-phone {
   font-weight: bold;
 }
 
-/* Space between the address and the e-mail line */
-.contact-info .contact-email {
-  margin: 14px 0 16px;
+/* The light blue line between the phone number and e-mail */
+.contact-divider {
+  margin: 0 8px;
+  color: #99ccff;
 }
 
-.contact-info a {
+/* Small space between the first line and the address */
+.contact-info .contact-address {
+  margin-top: 4px;
+}
+
+/* Keeps "Laguna Hills, CA 92653" together if the address wraps on a small screen */
+.no-wrap {
+  white-space: nowrap;
+}
+
+/* The phone number looks like the text around it but can be tapped to call */
+.contact-phone a {
   color: #006699;
-  text-decoration: underline;
-}
-
-.contact-info a:hover {
   text-decoration: none;
 }
 
+.contact-info .contact-email {
+  color: #0000ee;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
 .contact-info a:focus-visible {
-  outline: 3px solid #006699;
+  outline: 2px solid #006699;
   outline-offset: 2px;
 }
 
@@ -180,4 +267,96 @@
   padding-top: 16px;
   border-top: 1px solid #004466;
   font-size: 14px;
+}
+
+
+/* =====================================================
+   Smaller screens
+   ===================================================== */
+
+/* ---------- Tablets (narrower than the 1024px banner) ---------- */
+
+@media (max-width: 1023px) {
+  .home-intro {
+    padding: 32px 32px 40px;
+  }
+
+  .site-footer {
+    padding: 32px 32px 20px;
+  }
+}
+
+
+/* ---------- Phones and small tablets ---------- */
+
+@media (max-width: 700px) {
+  /* Show only the logo and the first photo so the logo stays big enough to read.
+     They now share the space: 279 / 529 = 52.74% and 250 / 529 = 47.26% */
+  /* ".banner" in front so this wins over ".banner img" above */
+  .banner .banner-photo-2,
+  .banner .banner-photo-3 {
+    display: none;
+  }
+
+  .banner-logo,
+  .banner-swoosh {
+    width: 52.74%;
+  }
+
+  .banner-photo-1 {
+    width: 47.26%;
+  }
+
+  /* Contact info moves under the banner and is centered */
+  .banner-bottom {
+    flex-direction: column;
+  }
+
+  .banner-swoosh {
+    align-self: flex-start;
+  }
+
+  .site-header .contact-info {
+    padding: 4px 20px 16px;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+  }
+
+  /* Phone and e-mail each get their own line, so the | is not needed */
+  .contact-phone {
+    display: block;
+  }
+
+  .contact-divider {
+    display: none;
+  }
+
+  .contact-info .contact-address {
+    margin-top: 0;
+  }
+
+  .home-intro {
+    padding: 24px 20px 32px;
+  }
+
+  .mission h1 {
+    font-size: 28px;
+  }
+
+  /* Photo goes under the text instead of beside it */
+  .about-preview {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  /* Footer: contact info on top, links underneath */
+  .site-footer {
+    padding: 28px 20px 16px;
+  }
+
+  .footer-top {
+    flex-direction: column;
+    gap: 24px;
+  }
 }
