@@ -51,13 +51,27 @@
 
 			<!-- Page content (shared styles in style.css, homepage extras in home.css) -->
 			<main id="main" class="page-content">
-				<section class="mission">
-					<h1>Our Mission</h1>
-					<p>To be the <strong>PREMIERE</strong> provider of outpatient orthopaedic physical therapy services in a supportive, professional, and personable environment.</p>
-					<p>We are committed to empowering you to excel and succeed in your rehabilitation process.</p>
+				<!-- Welcome: page title, the two main actions, and insurance -->
+				<section class="welcome">
+					<h1>Welcome to Premiere Physical Therapy</h1>
+					<p class="welcome-subtitle">Spine &amp; Sports Medicine in Laguna&nbsp;Hills,&nbsp;CA</p>
+
+					<div class="home-actions">
+						<a class="home-button" href="contact_us.html#appointment">Request an Appointment</a>
+						<a class="home-button home-button-outline" href="tel:9499001300">Call 949-900-1300</a>
+					</div>
+					<p class="insurance-line">We accept Medicare, Workers' Comp, and most PPO plans. <a href="patient_resources.html#insurance">See accepted insurance</a></p>
 				</section>
 
-				<section class="about-preview">
+				<section class="home-section">
+					<h2>Our Mission</h2>
+					<div class="mission">
+						<p>To be the <strong>PREMIERE</strong> provider of outpatient orthopaedic physical therapy services in a supportive, professional, and personable environment.</p>
+						<p>We are committed to empowering you to excel and succeed in your rehabilitation process.</p>
+					</div>
+				</section>
+
+				<section class="home-section about-preview">
 					<div class="about-text">
 						<h2>At Premiere Physical Therapy</h2>
 						<p>Our commitment to &quot;personalized care&quot; means more than just knowing your name and greeting you with a smile. It means we make it our priority to have knowledge of what makes you unique, such as your occupation and lifestyle. It means we are dedicated to giving you hands-on care and treatment that fit your individual needs and get you back on your feet as quickly as possible.</p>
@@ -65,6 +79,118 @@
 						<p>Through the superior clinical care provided by our knowledgeable staff, Premiere Physical Therapy offers our patients access to exceptional therapeutic care and the opportunity to resume the activities you enjoy.</p>
 					</div>
 					<img class="about-photo" src="images/PPT_about_us.jpg" width="184" height="275" alt="A physical therapist helping stretch a patient's leg over a foam roller">
+				</section>
+
+				<!-- Conditions from the Services page -->
+				<section class="home-section">
+					<h2>What We Treat</h2>
+					<div class="treat-grid">
+						<div>
+							<h3>Orthopaedic &amp; Sports Medicine</h3>
+							<p>Back and neck pain, knee and shoulder injuries, ankle injuries, sprains, tendonitis and post-surgical rehabilitation.</p>
+						</div>
+						<div>
+							<h3>Medical Conditions</h3>
+							<p>Arthritis, tension headaches, fibromyalgia, migraines, osteoporosis and scoliosis.</p>
+						</div>
+						<div>
+							<h3>Podiatric Conditions</h3>
+							<p>Heel spurs, plantar fasciitis, metatarsalgia and Morton's neuroma.</p>
+						</div>
+						<div>
+							<h3>Craniomandibular Conditions</h3>
+							<p>TMJ disorders.</p>
+						</div>
+					</div>
+					<p class="section-link"><a href="services.html">See all of our services</a></p>
+				</section>
+
+				<!-- One patient testimonial from the Services page -->
+				<section class="home-section">
+					<h2>What Our Patients Say</h2>
+					<!-- Testimonials from the Services page. script.js turns these into a
+					     slider with Previous / Next buttons. -->
+					<div class="quote-slider" id="quote-slider">
+						<figure class="home-quote">
+							<blockquote>
+								<p>After having knee surgery to repair my ACL, I was uncertain of my future and returning to playing basketball. After hours of countless strengthening exercises, I returned to basketball feeling stronger and quicker than ever before.</p>
+							</blockquote>
+							<figcaption>- Steve D.</figcaption>
+						</figure>
+						<figure class="home-quote">
+							<blockquote>
+								<p>A Miracle! I had experienced debilitating low back pain for many years until I was treated by the friendly, knowledgeable staff. The exercises and hands on treatment made an immense difference with my chronic pain.</p>
+							</blockquote>
+							<figcaption>- Jean H.</figcaption>
+						</figure>
+						<figure class="home-quote">
+							<blockquote>
+								<p>I have been to many therapy clinics and none compared to here. The patient care is phenomenal. I enjoyed being a patient here and would highly recommend the clinic.</p>
+							</blockquote>
+							<figcaption>- Greg T.</figcaption>
+						</figure>
+					</div>
+
+					<!-- Hidden until script.js sets up the slider -->
+					<div class="quote-controls" hidden>
+						<button type="button" id="quote-prev" aria-controls="quote-slider">&lsaquo; Previous</button>
+						<span class="quote-count" id="quote-count" aria-live="polite">1 of 3</span>
+						<button type="button" id="quote-next" aria-controls="quote-slider">Next &rsaquo;</button>
+					</div>
+
+					<p class="quote-source">Testimonials shown as published on Premiere PT's original website. <a href="services.html">Read more on our Services page</a></p>
+				</section>
+
+				<!-- The two physical therapists from the About Us page -->
+				<section class="home-section">
+					<h2>Meet Our Physical Therapists</h2>
+					<div class="therapist-row">
+						<div class="therapist">
+							<img src="images/Patrick.jpg" width="150" height="200" alt="Patrick Le, PT, MPT, OCS, CSCS, ATRIC" loading="lazy">
+							<div>
+								<h3>Patrick Le</h3>
+								<p class="therapist-credentials">PT, MPT, OCS, CSCS, ATRIC</p>
+								<p>Owner &amp; Director</p>
+							</div>
+						</div>
+						<div class="therapist">
+							<img src="images/Julie.jpg" width="150" height="200" alt="Julie Thomas, PT, DPT, CSCS" loading="lazy">
+							<div>
+								<h3>Julie Thomas</h3>
+								<p class="therapist-credentials">PT, DPT, CSCS</p>
+								<p>Physical Therapist</p>
+							</div>
+						</div>
+					</div>
+					<p class="section-link"><a href="about_us.html#staff">Meet our whole team</a></p>
+				</section>
+
+				<!-- Location and hours from the Contact Us page -->
+				<section class="home-section">
+					<h2>Visit Us</h2>
+					<div class="visit-row">
+						<img class="visit-photo" src="images/Lakehills-Bldg.jpg" width="200" height="134" alt="The clinic's office building in Moulton Business Park" loading="lazy">
+						<div>
+							<p><b>Premiere Physical Therapy</b><br>
+								23141 Moulton Pkwy Suite 201<br>
+								Laguna Hills, CA 92653<br>
+								Phone: <a href="tel:9499001300">949-900-1300</a></p>
+							<p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=23141+Moulton+Pkwy+Suite+201,+Laguna+Hills,+CA+92653" target="_blank" rel="noopener">Get directions in Google Maps</a></p>
+						</div>
+						<div>
+							<h3>Hours of Operation</h3>
+							<table class="hours-table">
+								<tr>
+									<th scope="row">Mon, Wed &amp; Fri</th>
+									<td>7am-6pm</td>
+								</tr>
+								<tr>
+									<th scope="row">Tues &amp; Thurs</th>
+									<td>8am-1pm</td>
+								</tr>
+							</table>
+						</div>
+					</div>
 				</section>
 			</main>
 
