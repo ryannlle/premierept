@@ -4,11 +4,13 @@
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Contact Us - Premiere Physical Therapy</title>
+		<meta name="description" content="Contact Premiere Physical Therapy in Laguna Hills, CA: phone, e-mail, hours, directions and appointment requests.">
+		<title>Contact Us &amp; Location - Premiere Physical Therapy</title>
 		<link rel="stylesheet" href="style.css">
 	</head>
 
 	<body>
+		<a class="skip-link" href="#main">Skip to main content</a>
 		<div class="page">
 
 			<!-- Banner: same images as the original site, laid out with flexbox instead of a table -->
@@ -38,18 +40,15 @@
 					<li><a href="about_us.html">ABOUT US</a></li>
 					<li><a href="services.html">SERVICES</a></li>
 					<li><a href="staff.html">STAFF</a></li>
-					<li><a href="insurance.html">INSURANCE</a></li>
-					<li><a href="patient_forms.html">PATIENT FORMS</a></li>
-					<li><a href="FAQs.html">FAQs</a></li>
-					<li><a href="location.html">LOCATION</a></li>
+					<li><a href="patient_resources.html">PATIENT RESOURCES</a></li>
 					<li><a href="contact_us.html" aria-current="page">CONTACT US</a></li>
 				</ul>
 			</nav>
 
 			<!-- Page content (styles in style.css, form script in script.js) -->
-			<main class="page-content">
+			<main id="main" class="page-content">
 				<h1>Contact Us</h1>
-				<p>Find the clinic's contact details or try the appointment request demo.</p>
+				<p>Call, e-mail or visit the clinic, or send us an appointment request.</p>
 
 				<div class="contact-grid">
 					<section class="contact-card">
@@ -65,34 +64,77 @@
 							23141 Moulton Pkwy, Suite 201<br>
 							Laguna Hills, CA 92653</p>
 
-						<p><a href="location.html">View clinic location</a></p>
+						<!-- Hours of Operation, from the old Location page -->
+						<h3>Hours of Operation</h3>
+						<table class="hours-table">
+							<tr>
+								<th scope="row">Mon, Wed &amp; Fri</th>
+								<td>7am-6pm</td>
+							</tr>
+							<tr>
+								<th scope="row">Tues &amp; Thurs</th>
+								<td>8am-1pm</td>
+							</tr>
+						</table>
 					</section>
 
 					<section class="contact-card">
-						<h2>Appointment request demo</h2>
-						<p>Choose a visit type and a preferred time to preview a sample request.</p>
+						<h2>Request an appointment</h2>
+						<p>Fill out the form and your e-mail app will open with your request ready to send. We will call you back to confirm a time.</p>
 
+						<!-- The browser checks the required fields before script.js runs -->
 						<form id="appointment-form">
+							<label for="patient-name">Name</label>
+							<input type="text" id="patient-name" name="name" autocomplete="name" required>
+
+							<label for="patient-phone">Phone</label>
+							<input type="tel" id="patient-phone" name="phone" autocomplete="tel" required>
+
 							<label for="visit-type">Visit type</label>
-							<select id="visit-type" required>
+							<select id="visit-type" name="visit-type" required>
 								<option value="">Choose a visit type</option>
 								<option value="Initial visit">Initial visit</option>
 								<option value="Follow-up visit">Follow-up visit</option>
 							</select>
 
 							<label for="visit-time">Preferred time</label>
-							<select id="visit-time" required>
+							<select id="visit-time" name="visit-time" required>
 								<option value="">Choose a time</option>
 								<option value="Morning">Morning</option>
 								<option value="Afternoon">Afternoon</option>
 							</select>
 
-							<button type="submit">Preview request</button>
+							<label for="visit-notes">Notes <span class="optional">(optional)</span></label>
+							<textarea id="visit-notes" name="notes" rows="3"></textarea>
+
+							<button type="submit">Send request</button>
 						</form>
 
-						<p id="confirmation" role="status"></p>
+						<!-- script.js writes a message here after the form is sent -->
+						<p id="form-status" role="status"></p>
 					</section>
 				</div>
+
+				<!-- Location (moved here from the old Location page) -->
+				<section class="location-section" id="location">
+					<h2>Location</h2>
+
+					<div class="location-row">
+						<img class="building-photo" src="images/Lakehills-Bldg.jpg" width="200" height="134" alt="The clinic's office building in Moulton Business Park" loading="lazy">
+						<div>
+							<p><b class="clinic-name">Premiere Physical Therapy</b><br>
+								23141 Moulton Pkwy Suite 201<br>
+								Laguna Hills, CA 92653</p>
+							<p>Located in <b>Moulton Business Park</b> between Lake Forest Dr. and Ridge Route Dr. Easily accessible from the Santa Ana (5), the San Diego (405) and CA-73.</p>
+							<p><a class="directions-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=23141+Moulton+Pkwy+Suite+201,+Laguna+Hills,+CA+92653" target="_blank" rel="noopener">Get directions in Google Maps</a></p>
+						</div>
+					</div>
+
+					<!-- Google Maps embed (sized in style.css) -->
+					<div class="map-frame">
+						<iframe src="https://maps.google.com/maps?q=23141+Moulton+Pkwy+Suite+201,+Laguna+Hills,+CA+92653&amp;z=15&amp;output=embed" title="Map of Premiere Physical Therapy, 23141 Moulton Pkwy Suite 201, Laguna Hills" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+					</div>
+				</section>
 
 				<p class="page-note">MIS 481 academic redesign. This student project is unaffiliated with Premiere Physical Therapy.</p>
 			</main>
@@ -110,10 +152,7 @@
 						<li><a href="about_us.html">About Us</a></li>
 						<li><a href="services.html">Services</a></li>
 						<li><a href="staff.html">Staff</a></li>
-						<li><a href="insurance.html">Insurance</a></li>
-						<li><a href="patient_forms.html">Patient Forms</a></li>
-						<li><a href="FAQs.html">FAQs</a></li>
-						<li><a href="location.html">Location</a></li>
+						<li><a href="patient_resources.html">Patient Resources</a></li>
 						<li><a href="contact_us.html">Contact Us</a></li>
 					</ul>
 				</div>
