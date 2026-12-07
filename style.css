@@ -37,7 +37,11 @@
 
 /* ---------- Navigation bar ---------- */
 
+/* The nav bar stays at the top of the screen while you scroll */
 .site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 5;
   background-color: #006699;
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -206,9 +210,10 @@ html:focus-within {
   scroll-behavior: smooth;
 }
 
-/* Leave a little room above a section when a jump link scrolls to it */
+/* Leave room above a section when a jump link scrolls to it,
+   so the sticky nav bar doesn't cover the heading */
 section[id] {
-  scroll-margin-top: 16px;
+  scroll-margin-top: 70px;
 }
 
 
@@ -334,14 +339,13 @@ body {
 
 
 /* ---------- Page content ---------- */
-/* Same spacing and text size as the table pages, so the page title
-   sits in the same spot when you switch pages (20px in from the edges,
-   13px Arial text in grey). */
+/* Same spacing on every page, so the page title sits in the same spot
+   when you switch pages (20px in from the edges, 15px Arial text in grey). */
 
 .page-content {
   padding: 20px 20px 40px;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   color: #666666;
   text-align: left;
 }
@@ -366,7 +370,7 @@ body {
 /* Small blue headings, like "We treat:" on the Services page */
 .page-content h3 {
   margin: 20px 0 8px;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: bold;
   color: #006699;
 }
@@ -511,6 +515,13 @@ body {
   color: #006699;
 }
 
+/* Note under the quotes saying where they came from */
+.page-content .testimonial-source {
+  margin: 10px 0 0;
+  font-size: 13px;
+  font-style: italic;
+}
+
 
 /* ---------- Contact Us page ---------- */
 
@@ -550,7 +561,7 @@ body {
   width: 100%;
   padding: 10px;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 13px;
+  font-size: 15px;
   border: 1px solid #99ccff;
   border-radius: 4px;
 }
@@ -594,14 +605,11 @@ body {
   color: #006699;
 }
 
-#form-status a {
-  text-decoration: underline;
-}
 
 /* Hours of Operation: days on the left, times on the right */
 .hours-table {
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .hours-table th,
@@ -765,7 +773,7 @@ body {
   border: 1px solid #99ccff;
   border-radius: 4px;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .faq-search input:focus-visible {
@@ -976,8 +984,7 @@ body {
 /* Class-project note under the copyright */
 .site-footer .footer-disclaimer {
   margin: 4px 0 0;
-  font-size: 12px;
-  font-style: italic;
+  font-size: 13px;
 }
 
 @media (max-width: 1023px) {
