@@ -192,7 +192,7 @@ body {
 /* Smaller section headings */
 h2 {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 20px;
+  font-size: 22px;
   color: #006699;
 }
 
@@ -220,6 +220,7 @@ section[id] {
   }
 
   .nav-links a,
+  .resource-links a,
   .nav-toggle::before,
   .nav-toggle::after {
     transition: none;
@@ -353,7 +354,7 @@ body {
 .page-content h1 {
   margin: 0 0 16px;
   font-family: "Times New Roman", Georgia, Times, serif;
-  font-size: 24px;
+  font-size: 30px;
   font-weight: bold;
   color: #666666;
 }
@@ -365,7 +366,7 @@ body {
 /* Small blue headings, like "We treat:" on the Services page */
 .page-content h3 {
   margin: 20px 0 8px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: bold;
   color: #006699;
 }
@@ -449,7 +450,7 @@ body {
 /* Name, then credentials, then role, each a step smaller */
 .staff-card h3 {
   margin: 0 0 2px;
-  font-size: 16px;
+  font-size: 17px;
 }
 
 .page-content .staff-credentials {
@@ -470,42 +471,6 @@ body {
 
 .staff-card p:last-child {
   margin-bottom: 0;
-}
-
-
-/* ---------- Staff page ---------- */
-
-/* One full-width row per person: photo on the left, bio on the right */
-.staff-profile {
-  display: flex;
-  gap: 20px;
-  align-items: flex-start;
-  padding: 20px 0;
-  border-bottom: 1px solid #d9e6f2;
-}
-
-.staff-profile:first-child {
-  padding-top: 0;
-}
-
-.staff-profile img {
-  flex-shrink: 0;
-  width: 150px;
-  border-radius: 4px;
-}
-
-.staff-profile h2 {
-  margin: 0 0 2px;
-  font-size: 18px;
-}
-
-.staff-profile p:last-child {
-  margin-bottom: 0;
-}
-
-.back-to-top {
-  margin-top: 13px;
-  text-align: right;
 }
 
 
@@ -713,19 +678,60 @@ body {
 
 /* ---------- Patient Resources page ---------- */
 
-/* Row of jump links to each section, in plain blue text like the rest of the site */
+/* "Jump to a section" bar: a light blue box with one button per section,
+   centered so it stands out at the top of this long page */
 .resource-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 24px;
   margin: 0 0 26px;
-  padding: 10px 0;
-  border-top: 1px solid #d9e6f2;
-  border-bottom: 1px solid #d9e6f2;
+  padding: 16px;
+  border: 1px solid #d9e6f2;
+  border-radius: 4px;
+  background-color: #eef6ff;
+  text-align: center;
 }
 
-.resource-links a {
+.resource-links-label {
+  margin: 0 0 10px;
   font-weight: bold;
+  color: #006699;
+}
+
+.resource-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-links li {
+  margin: 0;
+}
+
+/* Each link looks like a button: white with a blue border,
+   filling in blue when you hover over it */
+.resource-links a {
+  display: block;
+  padding: 10px 18px;
+  border: 2px solid #006699;
+  border-radius: 4px;
+  background-color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.page-content .resource-links a:hover,
+.resource-links a:focus-visible {
+  background-color: #006699;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.resource-links a:focus-visible {
+  outline: 2px solid #006699;
+  outline-offset: 2px;
 }
 
 /* Space between the sections */
@@ -873,12 +879,27 @@ body {
   .insurance-list {
     grid-template-columns: 1fr;
   }
+
+  /* Patient Resources: jump buttons in an even 2 x 2 grid */
+  .resource-links ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Every button fills its grid cell, so buttons in a row match in height */
+  .resource-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 100%;
+    padding: 10px 8px;
+  }
 }
 
 /* Very small phones: staff photo above the bio */
 @media (max-width: 480px) {
-  .staff-card,
-  .staff-profile {
+  .staff-card {
     flex-direction: column;
   }
 }
