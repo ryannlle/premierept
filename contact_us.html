@@ -169,5 +169,23 @@
   </footer>
 
   <script src="script.js"></script>
+    <script>
+    const appointmentForm = document.getElementById("appointment-form");
+    const confirmation = document.getElementById("confirmation");
+
+    appointmentForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const visit = document.getElementById("visit-type").value;
+      const time = document.getElementById("visit-time").value;
+
+      confirmation.textContent =
+        "Sample request: " + visit + " (" + time + "). No appointment has been booked.";
+    });
+
+    appointmentForm.addEventListener("change", function () {
+      confirmation.textContent = "";
+    });
+  </script>
 </body>
 </html>
