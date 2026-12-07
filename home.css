@@ -1,17 +1,134 @@
 /* =====================================================
    Homepage-only styles (linked only from index.html)
-   The banner, page box, page text and footer are shared
+   The banner, nav, page text and footer are shared
    and live in style.css.
    Colors from the original site:
      #006699  brand blue
+     #005580  darker blue (hover)
+     #eef6ff  light blue background
+     #d9e6f2  thin border lines
      #666666  grey text
    ===================================================== */
 
 
+/* ---------- Welcome (top of the page) ---------- */
+
+/* Light blue box with white space around it, so it sits apart from the nav bar */
+.welcome {
+  margin-top: 8px;
+  padding: 40px 20px 32px;
+  border: 1px solid #d9e6f2;
+  border-radius: 4px;
+  background-color: #eef6ff;
+  text-align: center;
+}
+
+/* Bigger than the other page titles because it's the first thing people see */
+.page-content .welcome h1 {
+  margin: 0 0 6px;
+  font-size: 38px;
+  color: #006699;
+}
+
+.page-content .welcome-subtitle {
+  margin: 0 0 24px;
+  font-size: 17px;
+}
+
+/* The two buttons side by side, centered */
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+/* Same blue and corners as the Contact Us form button.
+   ".page-content" in front so this wins over the normal blue link color */
+.page-content .home-button {
+  display: inline-block;
+  min-width: 200px;
+  box-sizing: border-box;
+  padding: 12px 20px;
+  border: 2px solid #006699;
+  border-radius: 4px;
+  background-color: #006699;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+}
+
+.page-content .home-button:hover {
+  border-color: #005580;
+  background-color: #005580;
+  text-decoration: none;
+}
+
+/* Second button: white with a blue border */
+.page-content .home-button-outline {
+  background-color: #ffffff;
+  color: #006699;
+}
+
+.page-content .home-button-outline:hover {
+  color: #ffffff;
+}
+
+.home-button:focus-visible {
+  outline: 2px solid #006699;
+  outline-offset: 2px;
+}
+
+.page-content .insurance-line {
+  margin: 0;
+  font-size: 14px;
+}
+
+
+/* ---------- Sections (every part of the page below Welcome) ---------- */
+
+/* Same space above every section, with a thin line between them */
+.home-section {
+  padding: 36px 0;
+  border-bottom: 1px solid #d9e6f2;
+}
+
+.home-section:last-child {
+  border-bottom: none;
+  padding-bottom: 8px;
+}
+
+/* Section headings are centered */
+.page-content .home-section > h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* "See all of our services" style links under a section */
+.page-content .section-link {
+  margin: 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+
 /* ---------- Our Mission ---------- */
 
+/* Narrower so the centered lines aren't too long to read */
 .mission {
-  margin-bottom: 26px;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.page-content .mission p {
+  font-size: 17px;
+}
+
+.page-content .mission p:last-child {
+  margin-bottom: 0;
 }
 
 .mission strong {
@@ -25,7 +142,11 @@
 .about-preview {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 32px;
+}
+
+.page-content .about-text p:last-child {
+  margin-bottom: 0;
 }
 
 .about-photo {
@@ -34,12 +155,253 @@
 }
 
 
+/* ---------- What We Treat ---------- */
+
+/* Four groups side by side, each one centered */
+.treat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.page-content .treat-grid h3 {
+  margin-top: 0;
+}
+
+.page-content .treat-grid p {
+  margin: 0;
+}
+
+
+/* ---------- What Our Patients Say ---------- */
+
+/* One centered quote on the light blue background */
+.home-quote {
+  max-width: 720px;
+  margin: 0 auto 16px;
+  padding: 28px 32px;
+  border-radius: 4px;
+  background-color: #eef6ff;
+  text-align: center;
+}
+
+.home-quote blockquote {
+  margin: 0 0 12px;
+}
+
+.page-content .home-quote p {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.5;
+  color: #555555;
+}
+
+.home-quote figcaption {
+  font-weight: bold;
+  color: #006699;
+}
+
+/* Testimonial slider: script.js adds "js-slider" so that, with JavaScript on,
+   all three quotes sit in the same spot and only one shows at a time.
+   The box stays as tall as the longest quote, so the page doesn't jump.
+   With JavaScript off, the three quotes simply show one under another. */
+.quote-slider.js-slider {
+  display: grid;
+  max-width: 720px;
+  margin: 0 auto 16px;
+}
+
+.quote-slider.js-slider .home-quote {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.quote-slider .home-quote.is-hidden {
+  visibility: hidden;
+}
+
+/* Previous / Next buttons with "1 of 3" between them */
+.quote-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.quote-controls button {
+  padding: 10px 18px;
+  border: 2px solid #006699;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #006699;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.quote-controls button:hover {
+  background-color: #006699;
+  color: #ffffff;
+}
+
+.quote-controls button:focus-visible {
+  outline: 2px solid #006699;
+  outline-offset: 2px;
+}
+
+.quote-count {
+  min-width: 48px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.page-content .quote-source {
+  margin: 0;
+  font-size: 13px;
+  font-style: italic;
+  text-align: center;
+}
+
+
+/* ---------- Meet Our Physical Therapists ---------- */
+
+.therapist-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px 64px;
+  margin-bottom: 20px;
+}
+
+/* Photo on the left, name and title on the right */
+.therapist {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.therapist img {
+  width: 90px;
+  height: 120px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 4px;
+}
+
+.page-content .therapist h3 {
+  margin: 0 0 2px;
+}
+
+.page-content .therapist p {
+  margin: 0;
+}
+
+.page-content .therapist-credentials {
+  font-size: 13px;
+  color: #006699;
+}
+
+
+/* ---------- Visit Us ---------- */
+
+/* Photo, address and hours in one centered row */
+.visit-row {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.visit-photo {
+  flex-shrink: 0;
+  border-radius: 4px;
+}
+
+.page-content .visit-row h3 {
+  margin-top: 0;
+}
+
+.page-content .visit-row p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 1023px) {
+  /* Conditions in two rows of two */
+  .treat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
 /* ---------- Phones and small tablets ---------- */
 
 @media (max-width: 700px) {
+  .welcome {
+    margin-top: 0;
+    padding: 28px 16px 24px;
+  }
+
+  .page-content .welcome h1 {
+    font-size: 30px;
+  }
+
+  /* Buttons fill the width so they are easy to tap */
+  .page-content .home-button {
+    flex: 1 1 100%;
+  }
+
+  .home-section {
+    padding: 28px 0;
+  }
+
   /* Photo goes under the text instead of beside it */
   .about-preview {
     flex-direction: column;
     gap: 24px;
+  }
+
+  /* Conditions stack in one column */
+  .treat-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* Same width for both therapists so their photos line up */
+  .therapist {
+    width: 270px;
+  }
+
+  .home-quote {
+    padding: 20px;
+  }
+
+  .page-content .home-quote p {
+    font-size: 17px;
+  }
+
+  /* Photo, address and hours stack */
+  .visit-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .hours-table {
+    margin: 0 auto;
   }
 }
