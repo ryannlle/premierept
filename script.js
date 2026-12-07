@@ -54,3 +54,29 @@ if (faqSearch) {
         noResults.hidden = matchCount !== 0;
     });
 }
+
+
+// ---------- Contact Us: appointment request demo ----------
+
+// Only runs on the Contact Us page (other pages don't have this form)
+const appointmentForm = document.getElementById("appointment-form");
+
+if (appointmentForm) {
+    const confirmation = document.getElementById("confirmation");
+
+    appointmentForm.addEventListener("submit", function (event) {
+        // Stop the page from reloading, since this is only a demo
+        event.preventDefault();
+
+        const visit = document.getElementById("visit-type").value;
+        const time = document.getElementById("visit-time").value;
+
+        confirmation.textContent =
+            "Sample request: " + visit + " (" + time + "). No appointment has been booked.";
+    });
+
+    // Clear the message when a choice changes
+    appointmentForm.addEventListener("change", function () {
+        confirmation.textContent = "";
+    });
+}
