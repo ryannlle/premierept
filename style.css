@@ -655,11 +655,6 @@ body {
   border: 0;
 }
 
-/* Small print at the bottom of the page */
-.page-note {
-  font-style: italic;
-}
-
 
 /* ---------- Project Overview page ---------- */
 
@@ -976,6 +971,13 @@ body {
   padding-top: 10px;
   border-top: 1px solid #004466;
   font-size: 12px;
+}
+
+/* Class-project note under the copyright */
+.site-footer .footer-disclaimer {
+  margin: 4px 0 0;
+  font-size: 12px;
+  font-style: italic;
 }
 
 @media (max-width: 1023px) {
