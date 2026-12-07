@@ -27,3 +27,30 @@ menuButton.addEventListener("click", function () {
 // JavaScript is off. This swaps in the current year automatically.
 const yearSpan = document.getElementById("current-year");
 yearSpan.textContent = new Date().getFullYear();
+
+
+// Patient Resources FAQ search
+const faqSearch = document.getElementById("faq-search");
+
+if (faqSearch) {
+    const faqItems = document.querySelectorAll(".faq-item");
+    const noResults = document.getElementById("no-results");
+
+    faqSearch.addEventListener("input", function () {
+        const searchText = faqSearch.value.toLowerCase().trim();
+        let matchCount = 0;
+
+        faqItems.forEach(function (item) {
+            const questionText = item.textContent.toLowerCase();
+
+            if (questionText.includes(searchText)) {
+                item.hidden = false;
+                matchCount++;
+            } else {
+                item.hidden = true;
+            }
+        });
+
+        noResults.hidden = matchCount !== 0;
+    });
+}

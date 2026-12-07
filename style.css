@@ -628,3 +628,103 @@ body {
     gap: 24px;
   }
 }
+
+
+/* First visit photo */
+.patient-resources #new-patients img {
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+/* Insurance providers in two columns */
+.patient-resources .insurance-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 20px;
+}
+
+/* Patient form download buttons */
+.patient-resources #patient-forms li {
+    margin-bottom: 15px;
+}
+
+.patient-resources #patient-forms a {
+    display: inline-block;
+    background-color: #006699;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.patient-resources #patient-forms a:hover {
+    background-color: #005580;
+}
+
+/* Expandable FAQ questions */
+.patient-resources .faq-item {
+    background-color: #eef6ff;
+    border: 1px solid #d9e6f2;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.patient-resources .faq-item summary {
+    padding: 15px;
+    color: #006699;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.patient-resources .faq-item summary:hover {
+    background-color: #d9e6f2;
+}
+
+.patient-resources .faq-item p {
+    padding: 0 15px 15px;
+    margin-bottom: 0;
+}
+
+/* Patient Resources mobile layout */
+@media (max-width: 700px) {
+    .patient-resources .resource-links {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .patient-resources .insurance-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* FAQ search bar */
+.patient-resources .faq-search {
+    margin-bottom: 20px;
+}
+
+.patient-resources .faq-search label {
+    display: block;
+    color: #006699;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.patient-resources .faq-search input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #d9e6f2;
+    border-radius: 4px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.patient-resources .faq-search input:focus {
+    outline: 2px solid #006699;
+}
+
+.patient-resources #no-results {
+    color: #666666;
+    font-style: italic;
+}
