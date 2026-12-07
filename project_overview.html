@@ -3,30 +3,13 @@
 
 	<head>
 		<meta charset="utf-8">
-		<!-- Tells phones to use the real screen width instead of zooming out -->
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<meta name="description" content="Premiere Physical Therapy provides outpatient orthopaedic physical therapy in Laguna Hills, CA. Call 949-900-1300.">
-		<title>Project Overview</title>
+		<title>Project Overview - Premiere Physical Therapy</title>
 		<link rel="stylesheet" href="style.css">
-		<link rel="stylesheet" href="home.css">
-		<style>
-			/* Simple boxes for each problem on this page only */
-			.problem {
-				border-left: 4px solid #006699;
-				background-color: #f4f8fb;
-				padding: 12px 16px;
-				margin-bottom: 20px;
-			}
-			.problem h2 {
-				margin: 0 0 10px;
-				font-size: 16px;
-				color: #006699;
-			}
-		</style>
 	</head>
 
 	<body>
-		<!-- Everything on the page sits inside this 1024px-wide box (styles in home.css) -->
+		<a class="skip-link" href="#main">Skip to main content</a>
 		<div class="page">
 
 			<!-- Banner: same images as the original site, laid out with flexbox instead of a table -->
@@ -52,25 +35,19 @@
 			<nav class="site-nav" aria-label="Main">
 				<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
 				<ul class="nav-links" id="nav-links">
-                    <li><a href="project_overview.html" aria-current="page">PROJECT OVERVIEW</a></li>
 					<li><a href="index.html">HOME</a></li>
 					<li><a href="about_us.html">ABOUT US</a></li>
 					<li><a href="services.html">SERVICES</a></li>
-					<li><a href="staff.html">STAFF</a></li>
-					<li><a href="insurance.html">INSURANCE</a></li>
-					<li><a href="patient_forms.html">PATIENT FORMS</a></li>
-					<li><a href="FAQs.html">FAQs</a></li>
-					<li><a href="location.html">LOCATION</a></li>
+					<li><a href="patient_resources.html">PATIENT RESOURCES</a></li>
 					<li><a href="contact_us.html">CONTACT US</a></li>
+					<li><a href="project_overview.html" aria-current="page">PROJECT OVERVIEW</a></li>
 				</ul>
 			</nav>
 
-			<!-- Homepage intro (styles in home.css) -->
-			<main class="home-intro">
-				<section class="mission">
-					<h1>Project Overview</h1>
-					<p>For our redesign project we chose <strong>Premiere Physical Therapy</strong>, a local outpatient physical therapy clinic in Laguna Hills, CA. Their current website still works, but it was last updated in 2009 and it shows. Below are the three biggest problems we found and how our redesign fixes them.</p>
-				</section>
+			<!-- Page content (styles in style.css) -->
+			<main id="main" class="page-content">
+				<h1>Project Overview</h1>
+				<p>For our redesign project we chose <strong>Premiere Physical Therapy</strong>, a local outpatient physical therapy clinic in Laguna Hills, CA. Their current website still works, but it was last updated in 2009 and it shows. Below are the three biggest problems we found and how our redesign fixes them.</p>
 
 				<section class="problem">
 					<h2>Problem 1: The layout doesn't fit different screens</h2>
@@ -106,15 +83,12 @@
 						<li><a href="index.html">Home</a></li>
 						<li><a href="about_us.html">About Us</a></li>
 						<li><a href="services.html">Services</a></li>
-						<li><a href="staff.html">Staff</a></li>
-						<li><a href="insurance.html">Insurance</a></li>
-						<li><a href="patient_forms.html">Patient Forms</a></li>
-						<li><a href="FAQs.html">FAQs</a></li>
-						<li><a href="location.html">Location</a></li>
+						<li><a href="patient_resources.html">Patient Resources</a></li>
 						<li><a href="contact_us.html">Contact Us</a></li>
 					</ul>
 				</div>
 				<p class="footer-copyright">&copy; <span id="current-year">2026</span> Premiere Physical Therapy</p>
+				<p class="footer-disclaimer">MIS 481 academic redesign. This student project is unaffiliated with Premiere Physical Therapy.</p>
 			</footer>
 
 		</div>

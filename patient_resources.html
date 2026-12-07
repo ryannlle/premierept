@@ -10,6 +10,7 @@
 
 
 <body>
+	<a class="skip-link" href="#main">Skip to main content</a>
 	<div class="page">
 		<!-- Banner: same images as the original site, laid out with flexbox instead of a table -->
 		<header class="site-header">
@@ -40,15 +41,14 @@
 				<li><a href="index.html">HOME</a></li>
 				<li><a href="about_us.html">ABOUT US</a></li>
 				<li><a href="services.html">SERVICES</a></li>
-				<li><a href="staff.html">STAFF</a></li>
 				<li><a href="patient_resources.html" aria-current="page">PATIENT RESOURCES</a></li>
-				<li><a href="location.html">LOCATION</a></li>
 				<li><a href="contact_us.html">CONTACT US</a></li>
+				<li><a href="project_overview.html">PROJECT OVERVIEW</a></li>
 			</ul>
 		</nav>
 
 		<!-- Patient Resources page content -->
-		<main class="page-content patient-resources">
+		<main id="main" class="page-content patient-resources">
 
 			<h1>Patient Resources</h1>
 
@@ -56,37 +56,37 @@
 				insurance coverage, patient forms, and frequently asked questions.</p>
 
 			<!-- Quick links to each section -->
-			<div class="resource-links">
-				<a href="#new-patients">New Patients</a>
-				<a href="#insurance">Insurance &amp; Billing</a>
-				<a href="#patient-forms">Patient Forms</a>
-				<a href="#faqs">FAQs</a>
-			</div>
+			<nav class="resource-links" aria-labelledby="jump-label">
+				<p class="resource-links-label" id="jump-label">Jump to a section</p>
+				<ul>
+					<li><a href="#new-patients">New Patients</a></li>
+					<li><a href="#insurance">Insurance &amp; Billing</a></li>
+					<li><a href="#patient-forms">Patient Forms</a></li>
+					<li><a href="#faqs">FAQs</a></li>
+				</ul>
+			</nav>
 
 			<!-- New patient information -->
-			<section id="new-patients">
+			<section id="new-patients" class="about-row">
+				<div class="about-content">
+					<h2>Preparing for Your First Visit</h2>
+					<p>During your first visit, a licensed physical therapist will evaluate your condition and develop an individualized treatment plan based on your needs.</p>
 
-				<h2>Preparing for Your First Visit</h2>
+					<h3>Before Your Appointment</h3>
+					<ul>
+						<li>Complete your new patient registration forms.</li>
+						<li>Confirm your insurance coverage and referral requirements.</li>
+						<li>Wear comfortable, loose-fitting clothing.</li>
+						<li>Be prepared to discuss your symptoms and treatment goals.</li>
+					</ul>
 
-				<p>During your first visit, a licensed physical therapist will
-					evaluate your condition and develop an individualized
-					treatment plan based on your needs.</p>
+					<p>Physical therapy visits typically last approximately 45 minutes to one hour.</p>
+				</div>
 
-				<h3>Before Your Appointment</h3>
-
-				<ul>
-					<li>Complete your new patient registration forms.</li>
-					<li>Confirm your insurance coverage and referral requirements.</li>
-					<li>Wear comfortable, loose-fitting clothing.</li>
-					<li>Be prepared to discuss your symptoms and treatment goals.</li>
-				</ul>
-
-				<p>Physical therapy visits typically last approximately
-					45 minutes to one hour.</p>
-
-				<img src="images/gym3a.jpg" width="200" height="300"
-					alt="Patient performing an exercise during physical therapy">
-
+				<!-- Photo on the right, like About Us and the homepage -->
+				<div class="about-sidebar">
+					<img class="clinic-photo" src="images/gym3a.jpg" width="200" height="300" alt="Patient performing an exercise during physical therapy">
+				</div>
 			</section>
 
 
@@ -102,8 +102,7 @@
 
 				<h3>Accepted Insurance Providers</h3>
 
-				<p>The original clinic website lists Medicare,
-					Workers' Compensation, and most PPO plans,
+				<p>We accept Medicare, Workers' Comp, and most PPO plans,
 					including:</p>
 
 				<ul class="insurance-list">
@@ -159,7 +158,7 @@
 				<p>Please review and complete the appropriate patient
 					paperwork before your first visit.</p>
 
-				<ul>
+				<ul class="form-links">
 					<li>
 						<a href="images/PPT_New_Patient_Visit_Form.pdf" download>
 							Download New Patient Visit Form
@@ -195,8 +194,8 @@
 
 				<details class="faq-item">
 					<summary>What do I need to start physical therapy?</summary>
-					<p>Contact the clinic to confirm referral requirements.
-						Your physician may recommend a frequency and duration
+					<p>You will require a referral from your physician.
+						Your doctor will generally recommend a frequency and duration
 						based on your diagnosis and present condition.</p>
 				</details>
 
@@ -287,13 +286,12 @@
 					<li><a href="index.html">Home</a></li>
 					<li><a href="about_us.html">About Us</a></li>
 					<li><a href="services.html">Services</a></li>
-					<li><a href="staff.html">Staff</a></li>
 					<li><a href="patient_resources.html">Patient Resources</a></li>
-					<li><a href="location.html">Location</a></li>
 					<li><a href="contact_us.html">Contact Us</a></li>
 				</ul>
 			</div>
 			<p class="footer-copyright">&copy; <span id="current-year">2026</span> Premiere Physical Therapy</p>
+			<p class="footer-disclaimer">MIS 481 academic redesign. This student project is unaffiliated with Premiere Physical Therapy.</p>
 		</footer>
 	</div>
 
